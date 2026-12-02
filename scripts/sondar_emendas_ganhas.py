@@ -49,8 +49,18 @@ if js and key:
                     sinais[a].append("CRM: etapa Emenda aprovada")
                 elif "encaminh" in st or "empenh" in st or "protocol" in st:
                     sinais[a].append("CRM: etapa Emenda encaminhada")
-                if str(r.get("Emenda/Ação", "")).strip():
-                    sinais[a].append("CRM: campo Emenda/Ação preenchido")
+                ea = n(r.get("Emenda/Ação", ""))
+                if ea:
+                    # classifica SEM imprimir o texto: já recebida x pedido planejado
+                    passado = [k for k in ("recebid", "pag", "liberad", "conquist", "destinou", "destinad",
+                                           "indicou", "indicad", "aprovad", "assinad", "empenh", "ganh")
+                               if k in ea]
+                    futuro = [k for k in ("propor", "pedir", "solicit", "potencial", "sugest", "buscar",
+                                          "articular", "apresentar", "pleitear", "possivel", "futur")
+                              if k in ea]
+                    anos = sorted({a_ for a_ in ("2023", "2024", "2025", "2026", "2027") if a_ in ea})
+                    sinais[a].append(f"CRM: Emenda/Ação preenchido (termos de já recebida: {passado or 'nenhum'}; "
+                                     f"de pedido futuro: {futuro or 'nenhum'}; anos citados: {anos or 'nenhum'})")
                 if not sinais[a]:
                     sinais[a].append("CRM: no CRM, sem emenda registrada")
     if "Prospecção" in abas:
@@ -67,7 +77,7 @@ try:
     from src import emendas
     chaves = ("ufscar", "futuro cientista", "universidade federal de sao carlos",
               "fundacao de apoio institucional", "fai ufscar", "fai-ufscar")
-    for ano in (2023, 2024, 2025):
+    for ano in ():  # painel do Power BI mudou (ValueError em 02/12/2026); fica desligado
         for l in emendas.linhas_da_api(ano):
             if any(k in n(l["objeto"]) for k in chaves):
                 print(f'PUBLICO|{ano}|{l["parlamentar"]}|{l["municipio"]}|{l["estagio"]}|{l["valor"]:.0f}|{l["objeto"][:160]}')
