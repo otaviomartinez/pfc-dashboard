@@ -157,7 +157,7 @@ e também sob demanda (aba **Actions → Radar de Descoberta → Run workflow**)
 - `SPREADSHEET_KEY` — o ID da planilha (o trecho entre `/d/` e `/edit` na URL do Google Sheets).
 
 Sem esses secrets, o radar roda mesmo assim e salva em `preview_local.csv` (não falha).
-
+----
 ### Adicionar uma fonte nova (Camada 2, sem programar)
 Edite **`radar/config_fontes.json`** e acrescente um bloco:
 ```json
