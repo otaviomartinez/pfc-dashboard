@@ -1,5 +1,6 @@
 deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima_data
 3712,Adilson Barroso,PL,AGUAS LINDAS DE GOIAS,GO,presenca,1,250.0,2026-06-17,2026-06-17
+3712,Adilson Barroso,PL,APARECIDA DE GOIANIA,GO,presenca,1,347.42,2026-11-14,2026-11-14
 3712,Adilson Barroso,PL,ARACATUBA,SP,presenca,1,114.69,2026-03-18,2026-03-18
 3712,Adilson Barroso,PL,ARAPONGAS,PR,presenca,1,57.98,2026-10-13,2026-10-13
 3712,Adilson Barroso,PL,ARARAQUARA,SP,escritorio,21,95309.04,2025-01-28,2026-10-21
@@ -11,13 +12,13 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3712,Adilson Barroso,PL,BALSAMO,SP,presenca,1,260.04,2025-09-26,2025-09-26
 3712,Adilson Barroso,PL,BARRETOS,SP,presenca,1,49.5,2026-03-06,2026-03-06
 3712,Adilson Barroso,PL,BARRINHA,SP,escritorio,1,98.97,2025-06-02,2025-06-02
-3712,Adilson Barroso,PL,BARRINHA,SP,presenca,205,52135.23,2025-01-25,2026-10-23
+3712,Adilson Barroso,PL,BARRINHA,SP,presenca,209,53497.35,2025-01-25,2026-11-12
 3712,Adilson Barroso,PL,BATATAIS,SP,presenca,1,317.05,2026-06-23,2026-06-23
 3712,Adilson Barroso,PL,BOA ESPERANCA DO SUL,SP,presenca,1,320.59,2025-06-17,2025-06-17
 3712,Adilson Barroso,PL,BOTUCATU,SP,presenca,4,740.96,2025-08-07,2026-03-24
 3712,Adilson Barroso,PL,BRAGANCA PAULISTA,SP,presenca,2,235.05,2025-03-21,2025-08-14
-3712,Adilson Barroso,PL,BRASILIA,DF,escritorio,1,544.7,2026-07-08,2026-07-08
-3712,Adilson Barroso,PL,BRASILIA,DF,presenca,61,9267.42,2025-01-06,2026-10-15
+3712,Adilson Barroso,PL,BRASILIA,DF,escritorio,2,4700.7,2026-07-08,2026-11-19
+3712,Adilson Barroso,PL,BRASILIA,DF,presenca,64,9995.92,2025-01-06,2026-11-27
 3712,Adilson Barroso,PL,BRODOWSKI,SP,presenca,3,681.62,2025-04-04,2026-03-31
 3712,Adilson Barroso,PL,BURI,SP,presenca,1,272.01,2025-06-17,2025-06-17
 3712,Adilson Barroso,PL,CAJAMAR,SP,presenca,5,1139.44,2025-05-13,2026-07-13
@@ -39,7 +40,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3712,Adilson Barroso,PL,FERNANDOPOLIS,SP,presenca,1,48.7,2026-03-19,2026-03-19
 3712,Adilson Barroso,PL,FOZ DO IGUACU,PR,presenca,1,1767.0,2026-10-13,2026-10-13
 3712,Adilson Barroso,PL,FRANCA,SP,presenca,2,162.33,2025-05-09,2025-06-12
-3712,Adilson Barroso,PL,GOIANESIA,GO,presenca,1,338.01,2025-09-01,2025-09-01
+3712,Adilson Barroso,PL,GOIANESIA,GO,presenca,2,579.37,2025-09-01,2026-11-22
 3712,Adilson Barroso,PL,GOUVEIA,MG,presenca,1,400.02,2026-06-23,2026-06-23
 3712,Adilson Barroso,PL,GUARANTA,SP,presenca,2,405.0,2026-03-18,2026-05-17
 3712,Adilson Barroso,PL,GUARULHOS,SP,presenca,1,30.8,2025-02-17,2025-02-17
@@ -108,7 +109,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3712,Adilson Barroso,PL,SAO PAULO,SP,presenca,14,4083.5,2025-02-07,2026-10-06
 3712,Adilson Barroso,PL,SAO SIMAO,SP,presenca,8,1296.3,2025-02-17,2025-10-03
 3712,Adilson Barroso,PL,SERTANOPOLIS,PR,presenca,1,312.84,2026-05-15,2026-05-15
-3712,Adilson Barroso,PL,SERTAOZINHO,SP,presenca,22,4696.36,2025-02-05,2026-10-17
+3712,Adilson Barroso,PL,SERTAOZINHO,SP,presenca,23,4834.61,2025-02-05,2026-11-07
 3712,Adilson Barroso,PL,SEVERINIA,SP,presenca,3,514.8,2025-01-27,2026-03-06
 3712,Adilson Barroso,PL,SOROCABA,SP,presenca,1,75.89,2026-07-29,2026-07-29
 3712,Adilson Barroso,PL,SUZANO,SP,presenca,1,113.99,2026-07-21,2026-07-21
@@ -132,16 +133,17 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3195,Adriana Ventura,NOVO,SAO PAULO,SP,presenca,6,4542.98,2025-06-17,2025-08-17
 3431,Alencar Santana,PT,BRASILIA,DF,escritorio,2,811.45,2025-01-01,2026-04-20
 3431,Alencar Santana,PT,BRASILIA,DF,presenca,1,250.0,2025-03-26,2025-03-26
+3431,Alencar Santana,PT,GUARULHOS,SP,escritorio,1,2723.0,2026-08-10,2026-08-10
 3431,Alencar Santana,PT,GUARULHOS,SP,presenca,9,46065.76,2025-02-03,2025-10-01
 3431,Alencar Santana,PT,SAO PAULO,SP,escritorio,73,17791.59,2025-01-07,2026-07-13
 3011,Alex Manente,CIDADANIA,SAO BERNARDO DO CAMPO,SP,escritorio,85,56693.76,2025-01-13,2026-05-12
 3011,Alex Manente,CIDADANIA,SAO PAULO,SP,escritorio,58,29732.94,2025-01-14,2026-07-01
-2373,Alexandre Leite,UNIÃO,BRASILIA,DF,escritorio,1,293.1,2026-09-01,2026-09-01
+2373,Alexandre Leite,UNIÃO,BRASILIA,DF,escritorio,2,593.0,2026-09-01,2026-11-09
 2373,Alexandre Leite,UNIÃO,BRASILIA,DF,presenca,33,6917.49,2025-01-31,2026-09-29
 2373,Alexandre Leite,UNIÃO,CRISTALINA,GO,presenca,1,140.0,2026-03-23,2026-03-23
 2373,Alexandre Leite,UNIÃO,GUARULHOS,SP,escritorio,1,491.74,2025-01-31,2025-01-31
 2373,Alexandre Leite,UNIÃO,RIBEIRAO PRETO,SP,presenca,1,180.04,2026-03-22,2026-03-22
-2373,Alexandre Leite,UNIÃO,SAO PAULO,SP,escritorio,7,59700.94,2025-01-09,2026-10-01
+2373,Alexandre Leite,UNIÃO,SAO PAULO,SP,escritorio,8,69700.94,2025-01-09,2026-11-03
 2373,Alexandre Leite,UNIÃO,SAO PAULO,SP,presenca,1,380.0,2025-01-31,2025-01-31
 2373,Alexandre Leite,UNIÃO,UBERLANDIA,MG,presenca,1,180.01,2026-03-23,2026-03-23
 3505,Alfredinho,PT,ARACARIGUAMA,SP,presenca,1,300.05,2025-04-11,2025-04-11
@@ -149,7 +151,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3505,Alfredinho,PT,BOA ESPERANCA DO SUL,SP,presenca,1,159.08,2026-07-14,2026-07-14
 3505,Alfredinho,PT,BOTUCATU,SP,presenca,2,431.0,2025-03-28,2025-03-28
 3505,Alfredinho,PT,BRASILIA,DF,escritorio,3,2756.5,2025-02-14,2025-10-29
-3505,Alfredinho,PT,BRASILIA,DF,presenca,42,10026.64,2025-02-01,2026-05-20
+3505,Alfredinho,PT,BRASILIA,DF,presenca,43,10314.08,2025-02-01,2026-11-10
 3505,Alfredinho,PT,CATALAO,GO,presenca,1,246.46,2025-03-11,2025-03-11
 3505,Alfredinho,PT,CRISTALINA,GO,presenca,1,70.0,2026-01-26,2026-01-26
 3505,Alfredinho,PT,FRANCA,SP,presenca,1,445.0,2025-10-30,2025-10-30
@@ -163,7 +165,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3505,Alfredinho,PT,RIBEIRAO PRETO,SP,presenca,2,978.61,2025-10-29,2025-10-31
 3505,Alfredinho,PT,SAO LOURENCO DA SERRA,SP,presenca,1,262.0,2025-01-08,2025-01-08
 3505,Alfredinho,PT,SAO PAULO,SP,escritorio,36,41059.9,2025-01-02,2026-03-01
-3505,Alfredinho,PT,SAO PAULO,SP,presenca,99,21243.37,2025-01-08,2026-07-12
+3505,Alfredinho,PT,SAO PAULO,SP,presenca,105,22505.05,2025-01-08,2026-11-04
 3505,Alfredinho,PT,SERTAOZINHO,SP,presenca,2,528.8,2025-03-30,2025-10-31
 3505,Alfredinho,PT,TUPI PAULISTA,SP,presenca,1,160.0,2025-07-22,2025-07-22
 3505,Alfredinho,PT,UBERABA,MG,presenca,1,243.65,2026-01-26,2026-01-26
@@ -174,8 +176,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3654,Antonio Carlos Rodrigues,PODE,AVARE,SP,presenca,1,333.28,2026-09-16,2026-09-16
 3654,Antonio Carlos Rodrigues,PODE,BADY BASSITT,SP,presenca,2,244.0,2025-06-26,2025-07-16
 3654,Antonio Carlos Rodrigues,PODE,BOITUVA,SP,presenca,1,256.17,2026-07-31,2026-07-31
-3654,Antonio Carlos Rodrigues,PODE,BRASILIA,DF,escritorio,7,4197.1,2025-03-25,2026-10-19
-3654,Antonio Carlos Rodrigues,PODE,BRASILIA,DF,presenca,54,28526.54,2025-02-03,2026-11-03
+3654,Antonio Carlos Rodrigues,PODE,BRASILIA,DF,escritorio,8,7212.8,2025-03-25,2026-11-26
+3654,Antonio Carlos Rodrigues,PODE,BRASILIA,DF,presenca,59,29541.75,2025-02-03,2026-12-01
 3654,Antonio Carlos Rodrigues,PODE,BURI,SP,presenca,1,298.82,2026-03-13,2026-03-13
 3654,Antonio Carlos Rodrigues,PODE,CAIEIRAS,SP,presenca,1,338.31,2026-03-12,2026-03-12
 3654,Antonio Carlos Rodrigues,PODE,CAMPINAS,SP,presenca,1,263.89,2026-09-28,2026-09-28
@@ -207,7 +209,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3654,Antonio Carlos Rodrigues,PODE,SAO CARLOS,SP,presenca,2,313.35,2025-07-07,2026-05-13
 3654,Antonio Carlos Rodrigues,PODE,SAO JOSE DO RIO PRETO,SP,presenca,11,2285.49,2025-01-07,2026-05-23
 3654,Antonio Carlos Rodrigues,PODE,SAO PAULO,SP,escritorio,12,7457.9,2025-02-20,2026-07-07
-3654,Antonio Carlos Rodrigues,PODE,SAO PAULO,SP,presenca,15,43140.37,2025-02-07,2026-06-25
+3654,Antonio Carlos Rodrigues,PODE,SAO PAULO,SP,presenca,17,53500.89,2025-02-07,2026-11-18
 3654,Antonio Carlos Rodrigues,PODE,TATUI,SP,presenca,1,247.72,2026-06-18,2026-06-18
 3654,Antonio Carlos Rodrigues,PODE,VOTUPORANGA,SP,presenca,1,292.04,2025-04-12,2025-04-12
 974,Arlindo Chinaglia,PT,AGUDOS,SP,presenca,1,240.16,2026-09-06,2026-09-06
@@ -227,7 +229,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 974,Arlindo Chinaglia,PT,BOITUVA,SP,presenca,5,977.78,2025-03-27,2026-02-28
 974,Arlindo Chinaglia,PT,BOTUCATU,SP,presenca,1,237.88,2025-06-14,2025-06-14
 974,Arlindo Chinaglia,PT,BRASILIA,DF,escritorio,1,5583.8,2025-12-30,2025-12-30
-974,Arlindo Chinaglia,PT,BRASILIA,DF,presenca,74,13903.59,2025-02-05,2026-10-13
+974,Arlindo Chinaglia,PT,BRASILIA,DF,presenca,84,15463.53,2025-02-05,2026-12-01
 974,Arlindo Chinaglia,PT,BURITAMA,SP,presenca,1,250.07,2026-09-25,2026-09-25
 974,Arlindo Chinaglia,PT,CACAPAVA,SP,presenca,1,217.18,2025-05-23,2025-05-23
 974,Arlindo Chinaglia,PT,CACONDE,SP,presenca,1,240.05,2025-09-19,2025-09-19
@@ -243,7 +245,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 974,Arlindo Chinaglia,PT,CORDEIROPOLIS,SP,presenca,3,278.86,2025-05-17,2026-03-07
 974,Arlindo Chinaglia,PT,COROADOS,SP,presenca,1,285.04,2025-04-04,2025-04-04
 974,Arlindo Chinaglia,PT,CRAVINHOS,SP,presenca,1,179.0,2026-07-30,2026-07-30
-974,Arlindo Chinaglia,PT,FORMOSA,GO,presenca,1,202.63,2026-02-03,2026-02-03
+974,Arlindo Chinaglia,PT,FORMOSA,GO,presenca,2,402.63,2026-02-03,2026-11-03
 974,Arlindo Chinaglia,PT,FOZ DO IGUACU,PR,presenca,1,66.0,2025-12-20,2025-12-20
 974,Arlindo Chinaglia,PT,FRANCA,SP,presenca,2,526.21,2025-03-15,2026-07-18
 974,Arlindo Chinaglia,PT,GAVIAO PEIXOTO,SP,presenca,1,153.64,2026-07-21,2026-07-21
@@ -253,7 +255,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 974,Arlindo Chinaglia,PT,GUZOLANDIA,SP,presenca,1,141.62,2026-01-15,2026-01-15
 974,Arlindo Chinaglia,PT,IARAS,SP,presenca,2,370.11,2026-05-28,2026-09-05
 974,Arlindo Chinaglia,PT,IBIPORA,PR,presenca,1,230.01,2026-05-30,2026-05-30
-974,Arlindo Chinaglia,PT,ILHA SOLTEIRA,SP,presenca,6,851.01,2025-06-13,2026-09-25
+974,Arlindo Chinaglia,PT,ILHA SOLTEIRA,SP,presenca,7,1046.01,2025-06-13,2026-09-25
 974,Arlindo Chinaglia,PT,IPUA,SP,presenca,1,225.07,2026-09-18,2026-09-18
 974,Arlindo Chinaglia,PT,ITAPETININGA,SP,presenca,2,348.0,2025-03-23,2026-09-15
 974,Arlindo Chinaglia,PT,ITIRAPUA,SP,presenca,1,222.75,2026-07-17,2026-07-17
@@ -299,8 +301,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 974,Arlindo Chinaglia,PT,SAO JOSE DO RIO PARDO,SP,presenca,1,208.0,2025-09-19,2025-09-19
 974,Arlindo Chinaglia,PT,SAO JOSE DO RIO PRETO,SP,presenca,8,1698.64,2025-02-22,2026-07-29
 974,Arlindo Chinaglia,PT,SAO JOSE DOS CAMPOS,SP,presenca,1,200.01,2026-08-20,2026-08-20
-974,Arlindo Chinaglia,PT,SAO PAULO,SP,escritorio,75,128624.4,2025-01-10,2026-10-15
-974,Arlindo Chinaglia,PT,SAO PAULO,SP,presenca,67,12577.74,2025-01-05,2026-10-06
+974,Arlindo Chinaglia,PT,SAO PAULO,SP,escritorio,79,134924.79,2025-01-10,2026-11-13
+974,Arlindo Chinaglia,PT,SAO PAULO,SP,presenca,68,12577.74,2025-01-05,2026-10-06
 974,Arlindo Chinaglia,PT,SAO SIMAO,SP,presenca,3,612.84,2025-01-17,2026-08-13
 974,Arlindo Chinaglia,PT,SERRA AZUL,SP,presenca,1,245.6,2026-09-27,2026-09-27
 974,Arlindo Chinaglia,PT,SERRANA,SP,presenca,1,278.24,2026-01-23,2026-01-23
@@ -326,8 +328,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1786,Arnaldo Jardim,CIDADANIA,BAURU,SP,presenca,4,540.48,2025-05-02,2026-09-10
 1786,Arnaldo Jardim,CIDADANIA,BERTIOGA,SP,presenca,1,311.54,2025-03-05,2025-03-05
 1786,Arnaldo Jardim,CIDADANIA,BOITUVA,SP,presenca,2,384.73,2025-01-30,2025-05-15
-1786,Arnaldo Jardim,CIDADANIA,BRASILIA,DF,escritorio,8,2881.6,2025-04-23,2026-08-06
-1786,Arnaldo Jardim,CIDADANIA,BRASILIA,DF,presenca,9,1000.0,2026-02-23,2026-10-15
+1786,Arnaldo Jardim,CIDADANIA,BRASILIA,DF,escritorio,9,3353.4,2025-04-23,2026-11-11
+1786,Arnaldo Jardim,CIDADANIA,BRASILIA,DF,presenca,13,1892.86,2026-02-23,2026-11-12
 1786,Arnaldo Jardim,CIDADANIA,CAMPINAS,SP,presenca,1,83.36,2026-10-09,2026-10-09
 1786,Arnaldo Jardim,CIDADANIA,CATANDUVA,SP,presenca,3,434.59,2025-03-14,2026-09-13
 1786,Arnaldo Jardim,CIDADANIA,CORDEIROPOLIS,SP,presenca,2,342.48,2026-06-26,2026-09-28
@@ -337,7 +339,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1786,Arnaldo Jardim,CIDADANIA,FRANCA,SP,presenca,1,200.0,2026-05-11,2026-05-11
 1786,Arnaldo Jardim,CIDADANIA,GUAIRA,SP,presenca,1,118.08,2026-08-26,2026-08-26
 1786,Arnaldo Jardim,CIDADANIA,GUARANTA,SP,presenca,1,143.0,2026-08-16,2026-08-16
-1786,Arnaldo Jardim,CIDADANIA,GUARULHOS,SP,escritorio,31,49484.66,2025-01-07,2026-08-18
+1786,Arnaldo Jardim,CIDADANIA,GUARULHOS,SP,escritorio,35,53932.38,2025-01-07,2026-10-01
 1786,Arnaldo Jardim,CIDADANIA,IGARACU DO TIETE,SP,presenca,1,130.03,2026-09-19,2026-09-19
 1786,Arnaldo Jardim,CIDADANIA,ITAPOLIS,SP,presenca,2,284.14,2026-06-13,2026-09-12
 1786,Arnaldo Jardim,CIDADANIA,ITATIBA,SP,presenca,1,159.93,2025-02-20,2025-02-20
@@ -362,22 +364,22 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1786,Arnaldo Jardim,CIDADANIA,SAO JOAQUIM DA BARRA,SP,presenca,1,230.0,2025-03-22,2025-03-22
 1786,Arnaldo Jardim,CIDADANIA,SAO JOSE DOS CAMPOS,SP,presenca,1,180.74,2025-01-26,2025-01-26
 1786,Arnaldo Jardim,CIDADANIA,SAO MANUEL,SP,presenca,1,186.21,2025-07-01,2025-07-01
-1786,Arnaldo Jardim,CIDADANIA,SAO PAULO,SP,escritorio,128,361337.27,2025-01-19,2026-10-19
-1786,Arnaldo Jardim,CIDADANIA,SAO PAULO,SP,presenca,122,19308.35,2025-01-14,2026-10-17
+1786,Arnaldo Jardim,CIDADANIA,SAO PAULO,SP,escritorio,130,361684.61,2025-01-19,2026-10-22
+1786,Arnaldo Jardim,CIDADANIA,SAO PAULO,SP,presenca,130,20536.15,2025-01-14,2026-11-09
 1786,Arnaldo Jardim,CIDADANIA,SERRANA,SP,presenca,2,344.01,2025-04-28,2026-09-15
 1786,Arnaldo Jardim,CIDADANIA,TAQUARITINGA,SP,presenca,1,95.46,2026-09-11,2026-09-11
 1786,Arnaldo Jardim,CIDADANIA,UBARANA,SP,presenca,1,105.5,2026-08-15,2026-08-15
 3021,Baleia Rossi,MDB,BOTUCATU,SP,presenca,1,284.58,2025-05-17,2025-05-17
 3021,Baleia Rossi,MDB,BRASILIA,DF,escritorio,11,4481.2,2025-04-01,2026-10-27
 3021,Baleia Rossi,MDB,CAJURU,SP,escritorio,10,1661.2,2025-01-06,2025-11-11
-3021,Baleia Rossi,MDB,CAMPINAS,SP,escritorio,37,21353.12,2025-01-17,2026-08-18
+3021,Baleia Rossi,MDB,CAMPINAS,SP,escritorio,39,22788.3,2025-01-17,2026-09-21
 3021,Baleia Rossi,MDB,OLIMPIA,SP,presenca,1,590.0,2025-11-28,2025-11-28
-3021,Baleia Rossi,MDB,RIBEIRAO PRETO,SP,escritorio,94,131983.6,2025-01-06,2026-09-21
-3021,Baleia Rossi,MDB,SAO PAULO,SP,escritorio,18,5654.8,2025-01-04,2026-09-18
-3707,Bruno Ganem,PODE,CAMPINAS,SP,escritorio,21,12021.57,2025-01-27,2026-09-25
+3021,Baleia Rossi,MDB,RIBEIRAO PRETO,SP,escritorio,96,132632.86,2025-01-06,2026-09-21
+3021,Baleia Rossi,MDB,SAO PAULO,SP,escritorio,19,6162.78,2025-01-04,2026-10-17
+3707,Bruno Ganem,PODE,CAMPINAS,SP,escritorio,22,12093.76,2025-01-27,2026-10-28
 3707,Bruno Ganem,PODE,FLORIANOPOLIS,SC,presenca,1,1440.0,2026-03-05,2026-03-05
-3707,Bruno Ganem,PODE,INDAIATUBA,SP,escritorio,73,117500.0,2025-01-02,2026-10-05
-3707,Bruno Ganem,PODE,SAO PAULO,SP,escritorio,87,34463.41,2025-01-22,2026-10-01
+3707,Bruno Ganem,PODE,INDAIATUBA,SP,escritorio,74,122439.91,2025-01-02,2026-11-05
+3707,Bruno Ganem,PODE,SAO PAULO,SP,escritorio,90,35623.67,2025-01-22,2026-10-27
 2950,Capitão Augusto,PL,ADOLFO,SP,presenca,1,261.09,2025-07-29,2025-07-29
 2950,Capitão Augusto,PL,AGUAS DE SANTA BARBARA,SP,presenca,2,334.05,2025-02-06,2026-07-15
 2950,Capitão Augusto,PL,ALTO ALEGRE,SP,presenca,1,260.0,2026-07-13,2026-07-13
@@ -386,28 +388,29 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2950,Capitão Augusto,PL,ARAMINA,SP,presenca,1,131.28,2025-05-01,2025-05-01
 2950,Capitão Augusto,PL,ARAPONGAS,PR,presenca,1,165.8,2025-09-27,2025-09-27
 2950,Capitão Augusto,PL,ARARAQUARA,SP,presenca,1,171.47,2026-06-02,2026-06-02
-2950,Capitão Augusto,PL,ASSIS,SP,escritorio,19,57000.0,2025-04-03,2026-10-06
+2950,Capitão Augusto,PL,ASSIS,SP,escritorio,20,60000.0,2025-04-03,2026-11-04
 2950,Capitão Augusto,PL,ASSIS,SP,presenca,1,245.02,2026-09-24,2026-09-24
+2950,Capitão Augusto,PL,AVAI,SP,presenca,1,245.0,2026-09-11,2026-09-11
 2950,Capitão Augusto,PL,AVARE,SP,presenca,2,408.01,2026-08-07,2026-09-18
 2950,Capitão Augusto,PL,BARIRI,SP,presenca,3,528.74,2026-05-16,2026-07-03
 2950,Capitão Augusto,PL,BARRETOS,SP,presenca,3,593.1,2025-01-18,2026-06-02
 2950,Capitão Augusto,PL,BARUERI,SP,presenca,4,456.33,2025-04-06,2026-08-11
-2950,Capitão Augusto,PL,BAURU,SP,escritorio,16,487.67,2025-03-29,2026-09-22
+2950,Capitão Augusto,PL,BAURU,SP,escritorio,17,519.62,2025-03-29,2026-10-08
 2950,Capitão Augusto,PL,BAURU,SP,presenca,9,2136.77,2025-03-27,2026-09-04
 2950,Capitão Augusto,PL,BIRIGUI,SP,presenca,1,89.9,2025-09-18,2025-09-18
 2950,Capitão Augusto,PL,BOITUVA,SP,presenca,6,1381.16,2025-02-13,2026-06-20
 2950,Capitão Augusto,PL,BOTUCATU,SP,presenca,4,804.93,2025-06-26,2026-03-09
 2950,Capitão Augusto,PL,BRASILIA,DF,escritorio,3,577.34,2025-02-12,2025-12-04
-2950,Capitão Augusto,PL,BRASILIA,DF,presenca,91,16433.32,2025-01-31,2026-10-27
+2950,Capitão Augusto,PL,BRASILIA,DF,presenca,96,17246.59,2025-01-31,2026-11-26
 2950,Capitão Augusto,PL,BRODOWSKI,SP,presenca,1,321.64,2026-05-08,2026-05-08
 2950,Capitão Augusto,PL,CAIEIRAS,SP,presenca,1,328.01,2025-08-12,2025-08-12
-2950,Capitão Augusto,PL,CAMPINAS,SP,escritorio,10,918.5,2025-03-13,2026-08-12
-2950,Capitão Augusto,PL,CAMPINAS,SP,presenca,10,2084.02,2025-02-01,2026-04-14
+2950,Capitão Augusto,PL,CAMPINAS,SP,escritorio,11,1050.68,2025-03-13,2026-10-13
+2950,Capitão Augusto,PL,CAMPINAS,SP,presenca,12,2717.3,2025-02-01,2026-11-12
 2950,Capitão Augusto,PL,CANDIDO MOTA,SP,presenca,11,1396.79,2025-06-09,2026-08-21
 2950,Capitão Augusto,PL,CRISTALINA,GO,presenca,1,50.0,2025-05-02,2025-05-02
 2950,Capitão Augusto,PL,CRUZEIRO DO OESTE,PR,presenca,1,230.02,2025-12-14,2025-12-14
 2950,Capitão Augusto,PL,DRACENA,SP,presenca,3,654.66,2025-10-17,2026-07-17
-2950,Capitão Augusto,PL,DUARTINA,SP,escritorio,12,958.8,2025-07-08,2026-10-01
+2950,Capitão Augusto,PL,DUARTINA,SP,escritorio,13,1038.7,2025-07-08,2026-11-03
 2950,Capitão Augusto,PL,DUARTINA,SP,presenca,1,150.0,2025-07-07,2025-07-07
 2950,Capitão Augusto,PL,FARTURA,SP,presenca,10,2287.05,2025-05-10,2026-08-07
 2950,Capitão Augusto,PL,FERNANDOPOLIS,SP,presenca,1,125.54,2025-05-01,2025-05-01
@@ -429,14 +432,14 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2950,Capitão Augusto,PL,LIMEIRA,SP,presenca,2,383.58,2026-07-15,2026-07-31
 2950,Capitão Augusto,PL,MACATUBA,SP,presenca,4,720.37,2025-05-10,2025-10-09
 2950,Capitão Augusto,PL,MARABA PAULISTA,SP,presenca,1,131.0,2026-08-11,2026-08-11
-2950,Capitão Augusto,PL,MARILIA,SP,presenca,173,38004.81,2025-01-14,2026-10-21
+2950,Capitão Augusto,PL,MARILIA,SP,presenca,178,38942.06,2025-01-14,2026-10-31
 2950,Capitão Augusto,PL,MONTE CASTELO,SP,presenca,1,119.0,2026-08-05,2026-08-05
 2950,Capitão Augusto,PL,NOVA ODESSA,SP,presenca,3,422.62,2025-07-16,2026-10-04
 2950,Capitão Augusto,PL,NOVO HORIZONTE,SP,presenca,1,270.02,2026-02-19,2026-02-19
 2950,Capitão Augusto,PL,OLIMPIA,SP,presenca,3,621.92,2025-08-24,2025-08-30
 2950,Capitão Augusto,PL,OSCAR BRESSANE,SP,presenca,2,212.13,2026-06-18,2026-08-12
 2950,Capitão Augusto,PL,OSVALDO CRUZ,SP,presenca,1,194.04,2026-07-02,2026-07-02
-2950,Capitão Augusto,PL,OURINHOS,SP,presenca,80,23536.57,2025-01-03,2026-10-23
+2950,Capitão Augusto,PL,OURINHOS,SP,presenca,84,24744.73,2025-01-03,2026-10-25
 2950,Capitão Augusto,PL,PAICANDU,PR,presenca,1,168.77,2025-09-27,2025-09-27
 2950,Capitão Augusto,PL,PALMITAL,SP,presenca,1,59.9,2026-03-16,2026-03-16
 2950,Capitão Augusto,PL,PANORAMA,SP,presenca,2,254.5,2025-10-17,2025-10-17
@@ -452,7 +455,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2950,Capitão Augusto,PL,POMPEIA,SP,presenca,1,305.19,2026-02-07,2026-02-07
 2950,Capitão Augusto,PL,PONGAI,SP,presenca,3,731.92,2026-04-27,2026-08-23
 2950,Capitão Augusto,PL,PRATANIA,SP,presenca,2,395.44,2026-03-09,2026-08-07
-2950,Capitão Augusto,PL,PRESIDENTE PRUDENTE,SP,escritorio,17,1360.78,2025-04-16,2026-09-21
+2950,Capitão Augusto,PL,PRESIDENTE PRUDENTE,SP,escritorio,18,1453.02,2025-04-16,2026-10-21
 2950,Capitão Augusto,PL,PRESIDENTE PRUDENTE,SP,presenca,1,125.97,2025-08-22,2025-08-22
 2950,Capitão Augusto,PL,PROMISSAO,SP,presenca,1,200.0,2026-05-09,2026-05-09
 2950,Capitão Augusto,PL,QUADRA,SP,presenca,1,198.02,2026-08-20,2026-08-20
@@ -460,9 +463,10 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2950,Capitão Augusto,PL,RIBEIRAO PRETO,SP,presenca,1,502.6,2026-05-13,2026-05-13
 2950,Capitão Augusto,PL,SANTA CRUZ DO RIO PARDO,SP,presenca,4,589.04,2026-01-27,2026-05-29
 2950,Capitão Augusto,PL,SANTA RITA DO PASSA QUATRO,SP,presenca,1,170.0,2025-12-19,2025-12-19
+2950,Capitão Augusto,PL,SAO JOSE DO RIO PRETO,SP,presenca,1,328.34,2026-10-25,2026-10-25
 2950,Capitão Augusto,PL,SAO JOSE DOS CAMPOS,SP,presenca,3,452.13,2025-12-19,2026-10-01
 2950,Capitão Augusto,PL,SAO MANUEL,SP,presenca,1,209.2,2026-06-03,2026-06-03
-2950,Capitão Augusto,PL,SAO PAULO,SP,escritorio,20,3052.33,2025-04-25,2026-09-01
+2950,Capitão Augusto,PL,SAO PAULO,SP,escritorio,21,3199.89,2025-04-25,2026-11-03
 2950,Capitão Augusto,PL,SAO PAULO,SP,presenca,22,3793.42,2025-02-17,2026-08-18
 2950,Capitão Augusto,PL,SAO ROQUE,SP,presenca,9,1452.63,2025-05-19,2026-04-22
 2950,Capitão Augusto,PL,SAO SEBASTIAO,SP,presenca,3,609.95,2025-04-21,2026-01-06
@@ -488,10 +492,10 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3244,Carla Zambelli,PL,RIBEIRAO PRETO,SP,presenca,4,1001.36,2025-03-12,2025-04-28
 3244,Carla Zambelli,PL,SANTA ROSA DE VITERBO,SP,presenca,1,160.05,2025-03-14,2025-03-14
 3244,Carla Zambelli,PL,SAO PAULO,SP,presenca,9,2166.26,2025-01-23,2025-05-15
-1552,Carlos Sampaio,PSD,BRASILIA,DF,escritorio,5,5871.1,2025-01-20,2026-08-26
+1552,Carlos Sampaio,PSD,BRASILIA,DF,escritorio,6,6159.6,2025-01-20,2026-11-05
 1552,Carlos Sampaio,PSD,BRASILIA,DF,presenca,5,1115.52,2025-05-06,2025-07-16
-1552,Carlos Sampaio,PSD,CAMPINAS,SP,escritorio,62,181095.51,2025-01-22,2026-09-25
-1963,Carlos Zarattini,PT,ARARAQUARA,SP,presenca,12,3402.65,2025-04-21,2026-06-30
+1552,Carlos Sampaio,PSD,CAMPINAS,SP,escritorio,64,189807.17,2025-01-22,2026-10-22
+1963,Carlos Zarattini,PT,ARARAQUARA,SP,presenca,13,3611.05,2025-04-21,2026-11-01
 1963,Carlos Zarattini,PT,AVANHANDAVA,SP,presenca,1,240.19,2026-04-10,2026-04-10
 1963,Carlos Zarattini,PT,BAURU,SP,presenca,2,1321.5,2026-02-21,2026-02-22
 1963,Carlos Zarattini,PT,BERTIOGA,SP,presenca,3,685.24,2025-03-22,2026-07-19
@@ -501,7 +505,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1963,Carlos Zarattini,PT,CAMPINAS,SP,presenca,22,6373.94,2025-02-01,2026-07-26
 1963,Carlos Zarattini,PT,CARAPICUIBA,SP,presenca,1,180.0,2026-04-16,2026-04-16
 1963,Carlos Zarattini,PT,CATANDUVA,SP,presenca,1,175.15,2025-10-03,2025-10-03
-1963,Carlos Zarattini,PT,DIADEMA,SP,presenca,121,25521.72,2025-01-03,2026-10-17
+1963,Carlos Zarattini,PT,DIADEMA,SP,presenca,128,27124.51,2025-01-03,2026-11-19
 1963,Carlos Zarattini,PT,EMBU DAS ARTES,SP,presenca,5,660.14,2025-05-08,2026-07-25
 1963,Carlos Zarattini,PT,FERRAZ DE VASCONCELOS,SP,presenca,1,221.95,2025-03-15,2025-03-15
 1963,Carlos Zarattini,PT,GUARANTA,SP,presenca,1,209.39,2025-10-30,2025-10-30
@@ -512,7 +516,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1963,Carlos Zarattini,PT,IGUAPE,SP,presenca,1,170.19,2026-01-28,2026-01-28
 1963,Carlos Zarattini,PT,JACAREI,SP,presenca,1,180.01,2025-11-14,2025-11-14
 1963,Carlos Zarattini,PT,JAGUARIUNA,SP,presenca,6,1096.3,2026-03-03,2026-07-05
-1963,Carlos Zarattini,PT,JUNDIAI,SP,presenca,2,553.46,2025-02-13,2025-02-23
+1963,Carlos Zarattini,PT,JUNDIAI,SP,presenca,3,703.46,2025-02-13,2026-10-22
 1963,Carlos Zarattini,PT,JUQUITIBA,SP,presenca,1,100.0,2025-05-29,2025-05-29
 1963,Carlos Zarattini,PT,MOGI MIRIM,SP,presenca,4,779.13,2026-02-20,2026-06-03
 1963,Carlos Zarattini,PT,NOVA ODESSA,SP,presenca,1,150.0,2026-06-11,2026-06-11
@@ -529,8 +533,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1963,Carlos Zarattini,PT,SANTOS,SP,presenca,3,1932.12,2026-04-04,2026-07-20
 1963,Carlos Zarattini,PT,SAO CARLOS,SP,presenca,1,241.71,2026-04-01,2026-04-01
 1963,Carlos Zarattini,PT,SAO JOSE DO RIO PRETO,SP,presenca,1,784.23,2025-10-04,2025-10-04
-1963,Carlos Zarattini,PT,SAO PAULO,SP,escritorio,127,270688.82,2025-01-07,2026-10-14
-1963,Carlos Zarattini,PT,SAO PAULO,SP,presenca,215,42275.71,2025-01-24,2026-10-19
+1963,Carlos Zarattini,PT,SAO PAULO,SP,escritorio,135,289672.75,2025-01-07,2026-11-17
+1963,Carlos Zarattini,PT,SAO PAULO,SP,presenca,221,43687.7,2025-01-24,2026-11-14
 1963,Carlos Zarattini,PT,SAO ROQUE,SP,presenca,2,369.48,2025-11-13,2026-02-05
 1963,Carlos Zarattini,PT,SUMARE,SP,presenca,2,458.92,2025-10-25,2026-05-08
 1963,Carlos Zarattini,PT,TABOAO DA SERRA,SP,presenca,3,544.72,2026-06-01,2026-06-25
@@ -541,8 +545,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 993,Celso Russomanno,REPUBLICANOS,ATIBAIA,SP,presenca,3,425.72,2025-07-27,2025-09-08
 993,Celso Russomanno,REPUBLICANOS,BARUERI,SP,presenca,4,1076.66,2025-08-15,2026-07-07
 993,Celso Russomanno,REPUBLICANOS,BOM JESUS DOS PERDOES,SP,presenca,1,350.17,2026-07-24,2026-07-24
-993,Celso Russomanno,REPUBLICANOS,BRASILIA,DF,escritorio,5,656.5,2025-05-06,2026-03-17
-993,Celso Russomanno,REPUBLICANOS,BRASILIA,DF,presenca,80,14124.12,2025-02-04,2026-08-19
+993,Celso Russomanno,REPUBLICANOS,BRASILIA,DF,escritorio,6,800.1,2025-05-06,2026-11-09
+993,Celso Russomanno,REPUBLICANOS,BRASILIA,DF,presenca,81,14274.3,2025-02-04,2026-10-07
 993,Celso Russomanno,REPUBLICANOS,CACAPAVA,SP,presenca,1,395.04,2026-03-15,2026-03-15
 993,Celso Russomanno,REPUBLICANOS,CAIEIRAS,SP,presenca,1,380.98,2025-08-21,2025-08-21
 993,Celso Russomanno,REPUBLICANOS,CAMPINAS,SP,presenca,4,1074.1,2025-07-11,2026-07-11
@@ -577,15 +581,15 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 993,Celso Russomanno,REPUBLICANOS,SAO BERNARDO DO CAMPO,SP,presenca,2,58.21,2025-02-07,2025-05-13
 993,Celso Russomanno,REPUBLICANOS,SAO CARLOS,SP,presenca,1,209.46,2025-05-01,2025-05-01
 993,Celso Russomanno,REPUBLICANOS,SAO JOAO DA BOA VISTA,SP,presenca,2,449.11,2026-07-16,2026-07-16
-993,Celso Russomanno,REPUBLICANOS,SAO PAULO,SP,escritorio,63,17085.97,2025-01-08,2026-08-24
+993,Celso Russomanno,REPUBLICANOS,SAO PAULO,SP,escritorio,64,17442.29,2025-01-08,2026-10-23
 993,Celso Russomanno,REPUBLICANOS,SAO PAULO,SP,presenca,331,70527.72,2024-12-16,2026-08-03
 993,Celso Russomanno,REPUBLICANOS,SAO ROQUE,SP,presenca,2,430.59,2025-04-15,2025-04-15
 993,Celso Russomanno,REPUBLICANOS,SOROCABA,SP,presenca,1,67.1,2025-08-15,2025-08-15
 993,Celso Russomanno,REPUBLICANOS,UBERABA,MG,presenca,1,184.39,2026-08-14,2026-08-14
 993,Celso Russomanno,REPUBLICANOS,VARZEA PAULISTA,SP,presenca,1,295.25,2025-11-23,2025-11-23
 3283,Cezinha de Madureira,PL,BRASILIA,DF,escritorio,6,5703.1,2025-01-23,2026-10-26
-3283,Cezinha de Madureira,PL,BRASILIA,DF,presenca,192,52986.41,2025-01-02,2026-11-03
-3283,Cezinha de Madureira,PL,SAO PAULO,SP,escritorio,37,89170.7,2025-04-14,2026-08-24
+3283,Cezinha de Madureira,PL,BRASILIA,DF,presenca,207,57097.45,2025-01-02,2026-12-02
+3283,Cezinha de Madureira,PL,SAO PAULO,SP,escritorio,41,111491.38,2025-04-14,2026-10-09
 3231,Coronel Tadeu,PL,PINDAMONHANGABA,SP,presenca,1,392.03,2025-07-19,2025-07-19
 3231,Coronel Tadeu,PL,SAO JOSE DO RIO PRETO,SP,presenca,3,985.59,2025-06-26,2025-07-08
 3231,Coronel Tadeu,PL,SAO PAULO,SP,presenca,3,951.91,2025-06-21,2025-07-05
@@ -597,8 +601,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3227,David Soares,PODE,BAURU,SP,presenca,6,1352.61,2025-04-16,2026-07-27
 3227,David Soares,PODE,BIRIGUI,SP,presenca,2,650.08,2025-10-20,2025-11-26
 3227,David Soares,PODE,BOITUVA,SP,presenca,1,107.7,2025-04-16,2025-04-16
-3227,David Soares,PODE,BRASILIA,DF,escritorio,5,362.2,2025-02-06,2026-05-07
-3227,David Soares,PODE,BRASILIA,DF,presenca,90,12473.26,2025-02-01,2026-10-29
+3227,David Soares,PODE,BRASILIA,DF,escritorio,6,731.6,2025-02-06,2026-11-25
+3227,David Soares,PODE,BRASILIA,DF,presenca,91,12575.68,2025-02-01,2026-10-29
 3227,David Soares,PODE,CAMPINAS,SP,presenca,6,783.17,2025-07-31,2026-07-14
 3227,David Soares,PODE,CAMPO LIMPO PAULISTA,SP,presenca,1,234.83,2026-07-29,2026-07-29
 3227,David Soares,PODE,CARAGUATATUBA,SP,presenca,2,534.82,2026-07-19,2026-07-21
@@ -610,7 +614,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3227,David Soares,PODE,GUARAREMA,SP,presenca,2,130.37,2026-05-22,2026-07-01
 3227,David Soares,PODE,GUARATINGUETA,SP,presenca,1,95.05,2025-09-18,2025-09-18
 3227,David Soares,PODE,GUARIBA,SP,presenca,2,216.75,2025-10-22,2025-11-19
-3227,David Soares,PODE,GUARULHOS,SP,presenca,5,695.1,2025-06-17,2026-10-19
+3227,David Soares,PODE,GUARULHOS,SP,presenca,6,884.6,2025-06-17,2026-11-10
 3227,David Soares,PODE,IBATE,SP,presenca,2,338.98,2025-02-10,2025-02-10
 3227,David Soares,PODE,INDAIATUBA,SP,presenca,1,119.98,2025-06-06,2025-06-06
 3227,David Soares,PODE,ITAPIRA,SP,presenca,1,70.03,2025-11-23,2025-11-23
@@ -650,7 +654,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3227,David Soares,PODE,RIBEIRAO PRETO,SP,presenca,10,3434.32,2025-07-31,2026-10-19
 3227,David Soares,PODE,RIO CLARO,SP,presenca,4,898.54,2026-02-10,2026-06-30
 3227,David Soares,PODE,RIO DAS PEDRAS,SP,presenca,1,280.0,2026-07-23,2026-07-23
-3227,David Soares,PODE,RIO DE JANEIRO,RJ,presenca,6,705.62,2025-12-01,2026-10-22
+3227,David Soares,PODE,RIO DE JANEIRO,RJ,presenca,7,913.63,2025-12-01,2026-11-26
 3227,David Soares,PODE,ROSEIRA,SP,presenca,1,244.24,2026-01-02,2026-01-02
 3227,David Soares,PODE,SALTO,SP,presenca,1,211.19,2026-06-20,2026-06-20
 3227,David Soares,PODE,SALVADOR,BA,presenca,1,413.8,2025-05-26,2025-05-26
@@ -664,9 +668,10 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3227,David Soares,PODE,SAO JOSE DO RIO PRETO,SP,presenca,11,3264.92,2025-05-19,2026-06-03
 3227,David Soares,PODE,SAO JOSE DOS CAMPOS,SP,presenca,3,785.76,2025-01-07,2026-05-22
 3227,David Soares,PODE,SAO MANUEL,SP,presenca,1,161.3,2025-04-18,2025-04-18
-3227,David Soares,PODE,SAO PAULO,SP,escritorio,48,89020.76,2024-12-12,2026-10-19
-3227,David Soares,PODE,SAO PAULO,SP,presenca,66,8425.22,2025-01-12,2026-10-28
+3227,David Soares,PODE,SAO PAULO,SP,escritorio,51,93726.06,2024-12-12,2026-11-17
+3227,David Soares,PODE,SAO PAULO,SP,presenca,70,9268.25,2025-01-12,2026-11-28
 3227,David Soares,PODE,SAO PEDRO,SP,presenca,1,237.76,2026-07-12,2026-07-12
+3227,David Soares,PODE,SAO ROQUE,SP,presenca,1,54.42,2026-10-31,2026-10-31
 3227,David Soares,PODE,SOROCABA,SP,presenca,3,1011.41,2025-08-15,2026-03-12
 3227,David Soares,PODE,SUZANO,SP,presenca,1,210.02,2026-07-18,2026-07-18
 3227,David Soares,PODE,TAUBATE,SP,presenca,2,226.26,2025-03-24,2025-10-31
@@ -678,11 +683,11 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3661,Delegado Bruno Lima,PODE,AMERICANA,SP,presenca,1,50.0,2025-06-12,2025-06-12
 3661,Delegado Bruno Lima,PODE,ARAGUARI,MG,presenca,1,235.19,2025-07-22,2025-07-22
 3661,Delegado Bruno Lima,PODE,BRASILIA,DF,escritorio,3,1161.6,2025-02-20,2026-04-08
-3661,Delegado Bruno Lima,PODE,BRASILIA,DF,presenca,108,39183.91,2025-01-18,2026-10-30
-3661,Delegado Bruno Lima,PODE,INDAIATUBA,SP,presenca,46,61797.96,2025-01-08,2026-10-16
+3661,Delegado Bruno Lima,PODE,BRASILIA,DF,presenca,110,39836.22,2025-01-18,2026-11-13
+3661,Delegado Bruno Lima,PODE,INDAIATUBA,SP,presenca,47,63825.65,2025-01-08,2026-11-04
 3661,Delegado Bruno Lima,PODE,LEME,SP,presenca,1,212.0,2025-07-23,2025-07-23
 3661,Delegado Bruno Lima,PODE,RIBEIRAO PRETO,SP,presenca,5,2954.64,2025-06-30,2025-10-19
-3661,Delegado Bruno Lima,PODE,SAO PAULO,SP,escritorio,54,263800.07,2025-01-16,2026-10-01
+3661,Delegado Bruno Lima,PODE,SAO PAULO,SP,escritorio,57,264476.87,2025-01-16,2026-10-07
 3661,Delegado Bruno Lima,PODE,SAO PAULO,SP,presenca,4,5261.32,2025-01-13,2025-07-26
 3661,Delegado Bruno Lima,PODE,UBERABA,MG,presenca,1,243.37,2025-07-26,2025-07-26
 3661,Delegado Bruno Lima,PODE,VITORIA,ES,presenca,1,357.0,2025-07-12,2025-07-12
@@ -691,7 +696,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3597,Delegado Palumbo,PODE,ARARAS,SP,presenca,1,165.15,2026-02-25,2026-02-25
 3597,Delegado Palumbo,PODE,ARUJA,SP,presenca,2,521.47,2026-07-18,2026-07-26
 3597,Delegado Palumbo,PODE,ASSIS,SP,presenca,1,510.0,2026-07-20,2026-07-20
-3597,Delegado Palumbo,PODE,BARUERI,SP,escritorio,9,27000.0,2025-10-28,2026-07-17
+3597,Delegado Palumbo,PODE,BARUERI,SP,escritorio,10,30126.6,2025-10-28,2026-10-17
 3597,Delegado Palumbo,PODE,BRASILIA,DF,escritorio,1,139.1,2025-05-17,2025-05-17
 3597,Delegado Palumbo,PODE,BRASILIA,DF,presenca,67,7377.96,2025-03-11,2026-10-08
 3597,Delegado Palumbo,PODE,CAJAMAR,SP,presenca,1,210.0,2025-10-14,2025-10-14
@@ -716,10 +721,10 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3597,Delegado Palumbo,PODE,OSASCO,SP,presenca,11,2072.37,2025-05-22,2026-04-16
 3597,Delegado Palumbo,PODE,PARAGUACU PAULISTA,SP,presenca,1,256.59,2026-07-21,2026-07-21
 3597,Delegado Palumbo,PODE,PIRASSUNUNGA,SP,presenca,5,1478.34,2025-06-30,2026-07-12
-3597,Delegado Palumbo,PODE,RIBEIRAO PRETO,SP,presenca,27,6418.38,2025-01-01,2026-07-23
-3597,Delegado Palumbo,PODE,SANTA BARBARA D'OESTE,SP,presenca,16,3540.46,2025-08-30,2026-08-08
-3597,Delegado Palumbo,PODE,SAO PAULO,SP,escritorio,92,70796.97,2024-12-23,2026-08-01
-3597,Delegado Palumbo,PODE,SAO PAULO,SP,presenca,228,50562.44,2025-01-06,2026-10-27
+3597,Delegado Palumbo,PODE,RIBEIRAO PRETO,SP,presenca,28,6939.54,2025-01-01,2026-11-21
+3597,Delegado Palumbo,PODE,SANTA BARBARA D'OESTE,SP,presenca,17,3935.85,2025-08-30,2026-11-07
+3597,Delegado Palumbo,PODE,SAO PAULO,SP,escritorio,95,74567.19,2024-12-23,2026-10-26
+3597,Delegado Palumbo,PODE,SAO PAULO,SP,presenca,236,52992.0,2025-01-06,2026-11-27
 3597,Delegado Palumbo,PODE,SAO ROQUE,SP,presenca,2,300.0,2025-10-22,2026-04-26
 3597,Delegado Palumbo,PODE,TAUBATE,SP,presenca,2,644.85,2025-10-18,2025-11-14
 3597,Delegado Palumbo,PODE,VARGEM GRANDE PAULISTA,SP,presenca,1,160.0,2025-09-20,2025-09-20
@@ -727,27 +732,28 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3620,Delegado Paulo Bilynskyj,PL,APARECIDA DE GOIANIA,GO,presenca,1,149.31,2026-08-14,2026-08-14
 3620,Delegado Paulo Bilynskyj,PL,ARAGUARI,MG,presenca,1,257.7,2025-02-12,2025-02-12
 3620,Delegado Paulo Bilynskyj,PL,ARARAQUARA,SP,presenca,4,1755.43,2025-06-26,2026-08-06
-3620,Delegado Paulo Bilynskyj,PL,ARARAS,SP,presenca,3,456.66,2026-06-09,2026-10-14
+3620,Delegado Paulo Bilynskyj,PL,ARARAS,SP,presenca,4,658.97,2026-06-09,2026-11-18
 3620,Delegado Paulo Bilynskyj,PL,BARUERI,SP,presenca,1,258.4,2025-11-11,2025-11-11
 3620,Delegado Paulo Bilynskyj,PL,BERTIOGA,SP,presenca,3,1261.42,2025-09-25,2025-10-10
 3620,Delegado Paulo Bilynskyj,PL,BOITUVA,SP,presenca,1,993.86,2026-06-03,2026-06-03
-3620,Delegado Paulo Bilynskyj,PL,BRASILIA,DF,escritorio,26,16840.9,2025-01-16,2026-10-18
-3620,Delegado Paulo Bilynskyj,PL,BRASILIA,DF,presenca,136,18191.36,2025-01-18,2026-10-06
-3620,Delegado Paulo Bilynskyj,PL,CAMPINAS,SP,escritorio,9,984.24,2025-05-16,2026-05-16
+3620,Delegado Paulo Bilynskyj,PL,BRASILIA,DF,escritorio,28,17739.4,2025-01-16,2026-11-17
+3620,Delegado Paulo Bilynskyj,PL,BRASILIA,DF,presenca,145,19675.23,2025-01-18,2026-11-24
+3620,Delegado Paulo Bilynskyj,PL,CAMPINAS,SP,escritorio,10,1032.5,2025-05-16,2026-11-16
 3620,Delegado Paulo Bilynskyj,PL,CAMPINAS,SP,presenca,8,3279.84,2025-08-27,2026-07-31
 3620,Delegado Paulo Bilynskyj,PL,CARAGUATATUBA,SP,presenca,4,1381.39,2026-06-02,2026-06-03
+3620,Delegado Paulo Bilynskyj,PL,CORDEIROPOLIS,SP,presenca,1,152.77,2026-10-29,2026-10-29
 3620,Delegado Paulo Bilynskyj,PL,CORUMBATAI,SP,presenca,2,857.3,2025-11-28,2026-03-01
 3620,Delegado Paulo Bilynskyj,PL,CURITIBA,PR,presenca,12,2410.38,2025-01-06,2025-07-24
 3620,Delegado Paulo Bilynskyj,PL,GUAICARA,SP,presenca,1,469.97,2025-12-12,2025-12-12
 3620,Delegado Paulo Bilynskyj,PL,GUARATINGUETA,SP,presenca,1,436.07,2025-12-01,2025-12-01
-3620,Delegado Paulo Bilynskyj,PL,GUARULHOS,SP,presenca,5,3843.78,2026-03-11,2026-06-22
+3620,Delegado Paulo Bilynskyj,PL,GUARULHOS,SP,presenca,6,4207.97,2026-03-11,2026-11-12
 3620,Delegado Paulo Bilynskyj,PL,IBATE,SP,presenca,1,439.41,2026-03-25,2026-03-25
 3620,Delegado Paulo Bilynskyj,PL,IPAMERI,GO,presenca,1,273.34,2025-02-13,2025-02-13
 3620,Delegado Paulo Bilynskyj,PL,ITAPECERICA DA SERRA,SP,presenca,1,1196.0,2025-10-09,2025-10-09
 3620,Delegado Paulo Bilynskyj,PL,ITUPEVA,SP,presenca,1,509.77,2026-04-23,2026-04-23
 3620,Delegado Paulo Bilynskyj,PL,JACAREI,SP,presenca,1,344.21,2025-08-05,2025-08-05
 3620,Delegado Paulo Bilynskyj,PL,JARINU,SP,presenca,1,241.36,2026-08-07,2026-08-07
-3620,Delegado Paulo Bilynskyj,PL,JUNDIAI,SP,presenca,3,877.21,2026-07-14,2026-10-18
+3620,Delegado Paulo Bilynskyj,PL,JUNDIAI,SP,presenca,4,1119.85,2026-07-14,2026-11-27
 3620,Delegado Paulo Bilynskyj,PL,LEME,SP,presenca,1,105.67,2026-10-19,2026-10-19
 3620,Delegado Paulo Bilynskyj,PL,LIMEIRA,SP,presenca,8,1731.83,2026-05-24,2026-08-13
 3620,Delegado Paulo Bilynskyj,PL,LINS,SP,presenca,1,472.87,2025-10-29,2025-10-29
@@ -759,7 +765,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3620,Delegado Paulo Bilynskyj,PL,PENAPOLIS,SP,presenca,1,549.02,2026-10-24,2026-10-24
 3620,Delegado Paulo Bilynskyj,PL,PINDORAMA,SP,presenca,1,467.44,2025-11-27,2025-11-27
 3620,Delegado Paulo Bilynskyj,PL,PIRACICABA,SP,presenca,8,3290.51,2026-04-23,2026-07-25
-3620,Delegado Paulo Bilynskyj,PL,PIRASSUNUNGA,SP,presenca,7,2223.34,2025-02-14,2026-10-08
+3620,Delegado Paulo Bilynskyj,PL,PIRASSUNUNGA,SP,presenca,11,2883.72,2025-02-14,2026-11-25
 3620,Delegado Paulo Bilynskyj,PL,PRATA,MG,presenca,1,186.88,2026-08-14,2026-08-14
 3620,Delegado Paulo Bilynskyj,PL,PRESIDENTE PRUDENTE,SP,presenca,2,584.36,2025-05-25,2025-10-04
 3620,Delegado Paulo Bilynskyj,PL,RIBEIRAO PRETO,SP,presenca,1,210.0,2025-08-29,2025-08-29
@@ -772,11 +778,11 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3620,Delegado Paulo Bilynskyj,PL,SAO BERNARDO DO CAMPO,SP,presenca,5,3900.17,2025-11-28,2026-05-14
 3620,Delegado Paulo Bilynskyj,PL,SAO CARLOS,SP,presenca,5,1536.53,2026-05-01,2026-06-20
 3620,Delegado Paulo Bilynskyj,PL,SAO JOAO DA BOA VISTA,SP,presenca,2,586.0,2026-03-25,2026-03-25
-3620,Delegado Paulo Bilynskyj,PL,SAO JOSE DO RIO PRETO,SP,escritorio,47,82435.25,2025-04-25,2026-10-01
-3620,Delegado Paulo Bilynskyj,PL,SAO JOSE DO RIO PRETO,SP,presenca,95,36303.69,2025-03-02,2026-10-22
+3620,Delegado Paulo Bilynskyj,PL,SAO JOSE DO RIO PRETO,SP,escritorio,49,87389.62,2025-04-25,2026-11-03
+3620,Delegado Paulo Bilynskyj,PL,SAO JOSE DO RIO PRETO,SP,presenca,99,38179.52,2025-03-02,2026-11-19
 3620,Delegado Paulo Bilynskyj,PL,SAO JOSE DOS CAMPOS,SP,presenca,4,973.32,2026-06-01,2026-06-02
 3620,Delegado Paulo Bilynskyj,PL,SAO PAULO,SP,escritorio,11,15290.37,2025-01-22,2026-06-01
-3620,Delegado Paulo Bilynskyj,PL,SAO PAULO,SP,presenca,233,81926.33,2025-01-02,2026-10-24
+3620,Delegado Paulo Bilynskyj,PL,SAO PAULO,SP,presenca,239,83461.3,2025-01-02,2026-11-24
 3620,Delegado Paulo Bilynskyj,PL,SAO PEDRO,SP,presenca,1,471.1,2025-10-24,2025-10-24
 3620,Delegado Paulo Bilynskyj,PL,TABOAO DA SERRA,SP,escritorio,1,700.0,2025-03-13,2025-03-13
 3620,Delegado Paulo Bilynskyj,PL,TABOAO DA SERRA,SP,presenca,1,410.8,2025-10-10,2025-10-10
@@ -785,7 +791,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3594,Delegado da Cunha,UNIÃO,ARACARIGUAMA,SP,presenca,1,72.0,2026-02-26,2026-02-26
 3594,Delegado da Cunha,UNIÃO,BAURU,SP,presenca,2,1132.12,2026-02-28,2026-02-28
 3594,Delegado da Cunha,UNIÃO,BRASILIA,DF,escritorio,2,469.52,2025-02-17,2026-03-19
-3594,Delegado da Cunha,UNIÃO,BRASILIA,DF,presenca,23,7525.37,2025-02-01,2026-08-18
+3594,Delegado da Cunha,UNIÃO,BRASILIA,DF,presenca,24,7784.24,2025-02-01,2026-11-17
 3594,Delegado da Cunha,UNIÃO,CAMPINAS,SP,presenca,1,1440.0,2025-11-27,2025-11-27
 3594,Delegado da Cunha,UNIÃO,CARAPICUIBA,SP,presenca,1,100.0,2025-10-01,2025-10-01
 3594,Delegado da Cunha,UNIÃO,FRANCISCO MORATO,SP,presenca,1,337.9,2025-06-05,2025-06-05
@@ -796,7 +802,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3594,Delegado da Cunha,UNIÃO,SAO CARLOS,SP,presenca,3,773.24,2025-09-26,2025-09-30
 3594,Delegado da Cunha,UNIÃO,SAO JOSE DO RIO PRETO,SP,presenca,2,1112.75,2025-11-04,2025-11-27
 3594,Delegado da Cunha,UNIÃO,SAO JOSE DOS CAMPOS,SP,presenca,1,330.24,2025-07-30,2025-07-30
-3594,Delegado da Cunha,UNIÃO,SAO PAULO,SP,escritorio,51,154894.08,2025-01-27,2026-09-23
+3594,Delegado da Cunha,UNIÃO,SAO PAULO,SP,escritorio,53,163423.17,2025-01-27,2026-10-26
 3594,Delegado da Cunha,UNIÃO,SAO PAULO,SP,presenca,7,2866.41,2025-02-06,2026-03-02
 3756,Douglas Viegas,UNIÃO,ARAMINA,SP,presenca,1,149.94,2025-07-13,2025-07-13
 3756,Douglas Viegas,UNIÃO,BELFORD ROXO,RJ,presenca,1,262.72,2025-12-13,2025-12-13
@@ -825,7 +831,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3489,Ely Santos,REPUBLICANOS,SAO JOAO D'ALIANCA,GO,presenca,1,285.1,2025-02-21,2025-02-21
 3489,Ely Santos,REPUBLICANOS,SAO PAULO,SP,presenca,3,826.81,2025-01-23,2026-02-11
 3489,Ely Santos,REPUBLICANOS,TABOAO DA SERRA,SP,presenca,4,965.37,2025-05-22,2026-03-06
-3563,Erika Hilton,PSOL,BRASILIA,DF,presenca,33,8093.22,2025-01-27,2026-08-12
+3563,Erika Hilton,PSOL,BRASILIA,DF,presenca,38,8820.52,2025-01-27,2026-11-22
 3563,Erika Hilton,PSOL,CAMPINAS,SP,presenca,2,300.0,2026-04-05,2026-08-02
 3563,Erika Hilton,PSOL,FRANCA,SP,presenca,1,250.0,2026-04-11,2026-04-11
 3563,Erika Hilton,PSOL,FRANCO DA ROCHA,SP,presenca,1,150.0,2026-07-20,2026-07-20
@@ -836,12 +842,12 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3563,Erika Hilton,PSOL,RIO DE JANEIRO,RJ,presenca,1,525.42,2025-02-08,2025-02-08
 3563,Erika Hilton,PSOL,SAO CARLOS,SP,presenca,1,243.42,2026-01-19,2026-01-19
 3563,Erika Hilton,PSOL,SAO LOURENCO DA SERRA,SP,presenca,1,50.0,2026-05-06,2026-05-06
-3563,Erika Hilton,PSOL,SAO PAULO,SP,presenca,122,20115.69,2025-01-15,2026-09-05
+3563,Erika Hilton,PSOL,SAO PAULO,SP,presenca,135,20935.69,2025-01-15,2026-11-06
 3563,Erika Hilton,PSOL,TABOAO DA SERRA,SP,presenca,1,150.0,2026-04-16,2026-04-16
 2917,Fausto Pinato,UNIÃO,ARARAQUARA,SP,presenca,7,1410.49,2025-02-02,2026-09-12
 2917,Fausto Pinato,UNIÃO,AREIOPOLIS,SP,presenca,1,250.06,2026-06-26,2026-06-26
 2917,Fausto Pinato,UNIÃO,BALSAMO,SP,presenca,1,149.97,2025-11-02,2025-11-02
-2917,Fausto Pinato,UNIÃO,BARUERI,SP,escritorio,18,77771.84,2025-01-31,2026-09-08
+2917,Fausto Pinato,UNIÃO,BARUERI,SP,escritorio,20,86493.32,2025-01-31,2026-10-28
 2917,Fausto Pinato,UNIÃO,BARUERI,SP,presenca,68,9616.13,2025-01-09,2026-10-06
 2917,Fausto Pinato,UNIÃO,BRASILIA,DF,escritorio,6,2295.9,2025-02-03,2026-09-22
 2917,Fausto Pinato,UNIÃO,BRASILIA,DF,presenca,43,6623.43,2025-02-02,2026-02-11
@@ -853,7 +859,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2917,Fausto Pinato,UNIÃO,CORDEIROPOLIS,SP,presenca,1,342.65,2026-09-10,2026-09-10
 2917,Fausto Pinato,UNIÃO,CORUMBATAI,SP,presenca,1,164.46,2026-06-14,2026-06-14
 2917,Fausto Pinato,UNIÃO,DESCALVADO,SP,presenca,2,459.0,2026-09-08,2026-09-08
-2917,Fausto Pinato,UNIÃO,FERNANDOPOLIS,SP,presenca,33,126677.36,2025-01-31,2026-10-01
+2917,Fausto Pinato,UNIÃO,FERNANDOPOLIS,SP,presenca,34,133305.53,2025-01-31,2026-10-30
 2917,Fausto Pinato,UNIÃO,FLORIANOPOLIS,SC,escritorio,7,3674.32,2025-01-02,2025-10-03
 2917,Fausto Pinato,UNIÃO,IACANGA,SP,presenca,1,80.01,2026-08-16,2026-08-16
 2917,Fausto Pinato,UNIÃO,IBATE,SP,presenca,2,307.08,2025-11-02,2026-06-15
@@ -879,7 +885,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2917,Fausto Pinato,UNIÃO,SAO BERNARDO DO CAMPO,SP,presenca,2,324.0,2025-03-07,2025-10-14
 2917,Fausto Pinato,UNIÃO,SAO CARLOS,SP,presenca,10,1403.47,2025-04-22,2026-10-01
 2917,Fausto Pinato,UNIÃO,SAO JOSE DO RIO PRETO,SP,presenca,4,1106.76,2026-04-25,2026-09-26
-2917,Fausto Pinato,UNIÃO,SAO PAULO,SP,escritorio,13,13000.0,2025-07-31,2026-09-30
+2917,Fausto Pinato,UNIÃO,SAO PAULO,SP,escritorio,14,14000.0,2025-07-31,2026-10-30
 2917,Fausto Pinato,UNIÃO,SAO PAULO,SP,presenca,46,6810.41,2025-01-08,2026-10-09
 2917,Fausto Pinato,UNIÃO,TUPA,SP,presenca,1,145.43,2026-06-26,2026-06-26
 2917,Fausto Pinato,UNIÃO,VOTUPORANGA,SP,presenca,2,380.18,2025-05-26,2026-03-08
@@ -893,8 +899,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3568,Felipe Becari,PODE,BARUERI,SP,presenca,2,455.52,2026-09-09,2026-09-26
 3568,Felipe Becari,PODE,BAURU,SP,presenca,1,261.37,2026-01-22,2026-01-22
 3568,Felipe Becari,PODE,BRAGANCA PAULISTA,SP,presenca,1,200.0,2026-07-27,2026-07-27
-3568,Felipe Becari,PODE,BRASILIA,DF,escritorio,5,6385.6,2025-03-18,2026-09-10
-3568,Felipe Becari,PODE,BRASILIA,DF,presenca,80,9204.15,2025-02-01,2026-11-03
+3568,Felipe Becari,PODE,BRASILIA,DF,escritorio,7,11985.6,2025-03-18,2026-11-10
+3568,Felipe Becari,PODE,BRASILIA,DF,presenca,84,9973.31,2025-02-01,2026-11-23
 3568,Felipe Becari,PODE,CACAPAVA,SP,presenca,2,460.0,2026-02-09,2026-02-09
 3568,Felipe Becari,PODE,CACHOEIRA PAULISTA,SP,presenca,1,123.8,2026-01-12,2026-01-12
 3568,Felipe Becari,PODE,CAIEIRAS,SP,presenca,4,623.0,2025-08-15,2026-09-21
@@ -924,11 +930,11 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3568,Felipe Becari,PODE,SANTO ANTONIO DE POSSE,SP,presenca,1,372.15,2026-08-29,2026-08-29
 3568,Felipe Becari,PODE,SAO CARLOS,SP,presenca,6,1593.06,2026-07-17,2026-09-18
 3568,Felipe Becari,PODE,SAO JOSE DO RIO PRETO,SP,presenca,1,310.0,2026-08-21,2026-08-21
-3568,Felipe Becari,PODE,SAO PAULO,SP,presenca,164,27182.83,2025-01-29,2026-10-28
+3568,Felipe Becari,PODE,SAO PAULO,SP,presenca,168,28197.26,2025-01-29,2026-11-24
 3568,Felipe Becari,PODE,TATUI,SP,presenca,1,141.8,2026-07-29,2026-07-29
-3612,Fábio Teruel,MDB,BARUERI,SP,presenca,17,4923.26,2025-01-19,2026-10-23
+3612,Fábio Teruel,MDB,BARUERI,SP,presenca,18,5198.19,2025-01-19,2026-11-23
 3612,Fábio Teruel,MDB,BRASILIA,DF,escritorio,2,1019.7,2025-01-28,2025-05-21
-3612,Fábio Teruel,MDB,BRASILIA,DF,presenca,71,13613.01,2025-02-01,2026-10-26
+3612,Fábio Teruel,MDB,BRASILIA,DF,presenca,72,13848.45,2025-02-01,2026-11-24
 3612,Fábio Teruel,MDB,CAMPINAS,SP,presenca,1,100.0,2026-02-28,2026-02-28
 3612,Fábio Teruel,MDB,CATALAO,GO,presenca,1,186.01,2025-02-16,2025-02-16
 3612,Fábio Teruel,MDB,CERQUEIRA CESAR,SP,presenca,1,315.41,2026-01-16,2026-01-16
@@ -937,22 +943,22 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3612,Fábio Teruel,MDB,GUARUJA,SP,presenca,1,271.19,2025-12-06,2025-12-06
 3612,Fábio Teruel,MDB,ITU,SP,presenca,3,900.18,2025-12-05,2026-06-11
 3612,Fábio Teruel,MDB,MONTE ALTO,SP,presenca,1,256.75,2025-10-10,2025-10-10
-3612,Fábio Teruel,MDB,OSASCO,SP,presenca,5,1585.73,2026-06-02,2026-10-02
+3612,Fábio Teruel,MDB,OSASCO,SP,presenca,6,1887.8,2026-06-02,2026-11-06
 3612,Fábio Teruel,MDB,PIRACICABA,SP,presenca,1,179.29,2025-12-08,2025-12-08
 3612,Fábio Teruel,MDB,RIBEIRAO PRETO,SP,presenca,1,244.93,2025-02-16,2025-02-16
 3612,Fábio Teruel,MDB,SANTA RITA DO PASSA QUATRO,SP,presenca,1,240.02,2025-11-15,2025-11-15
 3612,Fábio Teruel,MDB,SANTANA DE PARNAIBA,SP,presenca,1,183.69,2026-03-01,2026-03-01
 3612,Fábio Teruel,MDB,SANTOPOLIS DO AGUAPEI,SP,presenca,1,294.65,2026-01-16,2026-01-16
 3612,Fábio Teruel,MDB,SAO CARLOS,SP,presenca,1,265.01,2025-02-16,2025-02-16
-3612,Fábio Teruel,MDB,SAO PAULO,SP,escritorio,21,7806.0,2025-01-03,2026-09-16
-3612,Fábio Teruel,MDB,SAO PAULO,SP,presenca,197,55048.29,2025-01-01,2026-10-24
+3612,Fábio Teruel,MDB,SAO PAULO,SP,escritorio,22,8326.0,2025-01-03,2026-11-18
+3612,Fábio Teruel,MDB,SAO PAULO,SP,presenca,207,58159.73,2025-01-01,2026-11-25
 3612,Fábio Teruel,MDB,SAO PEDRO,SP,presenca,1,231.72,2025-02-16,2025-02-16
 3612,Fábio Teruel,MDB,UBERABA,MG,presenca,4,1001.1,2025-11-06,2026-02-28
 3612,Fábio Teruel,MDB,UBERLANDIA,MG,presenca,3,642.85,2025-02-14,2025-12-08
 1652,Gilberto Nascimento,PODE,BRASILIA,DF,escritorio,15,59693.9,2025-01-24,2026-10-26
-1652,Gilberto Nascimento,PODE,BRASILIA,DF,presenca,19,26450.0,2025-01-20,2026-10-13
+1652,Gilberto Nascimento,PODE,BRASILIA,DF,presenca,20,28950.0,2025-01-20,2026-11-10
 1652,Gilberto Nascimento,PODE,SAO PAULO,SP,escritorio,15,10020.32,2025-03-12,2026-10-16
-1652,Gilberto Nascimento,PODE,SAO PAULO,SP,presenca,21,90295.79,2025-02-03,2026-10-01
+1652,Gilberto Nascimento,PODE,SAO PAULO,SP,presenca,22,95492.63,2025-02-03,2026-11-01
 3655,Guilherme Boulos,PSOL,BRASILIA,DF,escritorio,10,10500.0,2025-01-18,2025-10-17
 3655,Guilherme Boulos,PSOL,NOVO HAMBURGO,RS,escritorio,10,7939.9,2025-01-08,2025-10-06
 3390,Guilherme Derrite,PP,AMERICANA,SP,presenca,1,332.79,2026-08-04,2026-08-04
@@ -962,8 +968,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3390,Guilherme Derrite,PP,BEBEDOURO,SP,presenca,1,318.44,2026-07-27,2026-07-27
 3390,Guilherme Derrite,PP,BOTUCATU,SP,presenca,1,396.78,2026-07-17,2026-07-17
 3390,Guilherme Derrite,PP,BRAGANCA PAULISTA,SP,presenca,2,541.04,2026-08-11,2026-08-11
-3390,Guilherme Derrite,PP,BRASILIA,DF,escritorio,1,3850.7,2025-12-15,2025-12-15
-3390,Guilherme Derrite,PP,BRASILIA,DF,presenca,28,7260.57,2025-12-03,2026-10-29
+3390,Guilherme Derrite,PP,BRASILIA,DF,escritorio,2,7937.5,2025-12-15,2026-11-19
+3390,Guilherme Derrite,PP,BRASILIA,DF,presenca,36,9393.9,2025-12-03,2026-12-03
 3390,Guilherme Derrite,PP,CAMPANHA,MG,presenca,1,335.03,2026-05-26,2026-05-26
 3390,Guilherme Derrite,PP,CAMPINAS,SP,presenca,11,2437.16,2026-05-15,2026-08-13
 3390,Guilherme Derrite,PP,CEDRAL,SP,presenca,1,346.68,2026-07-06,2026-07-06
@@ -971,6 +977,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3390,Guilherme Derrite,PP,JABOTICABAL,SP,presenca,1,145.25,2026-07-28,2026-07-28
 3390,Guilherme Derrite,PP,JALES,SP,presenca,1,178.63,2026-07-29,2026-07-29
 3390,Guilherme Derrite,PP,JAU,SP,presenca,1,138.64,2026-07-16,2026-07-16
+3390,Guilherme Derrite,PP,JUNDIAI,SP,presenca,1,335.54,2026-11-17,2026-11-17
 3390,Guilherme Derrite,PP,MONTE MOR,SP,presenca,1,158.44,2026-08-03,2026-08-03
 3390,Guilherme Derrite,PP,PARACATU,MG,presenca,1,312.41,2026-05-14,2026-05-14
 3390,Guilherme Derrite,PP,PARAOPEBA,MG,presenca,1,301.02,2026-05-14,2026-05-14
@@ -980,10 +987,10 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3390,Guilherme Derrite,PP,RIBEIRAO PRETO,SP,presenca,2,792.48,2026-06-20,2026-06-20
 3390,Guilherme Derrite,PP,SAO CARLOS,SP,presenca,5,1438.87,2026-07-16,2026-07-29
 3390,Guilherme Derrite,PP,SAO JOSE DO RIO PRETO,SP,presenca,2,665.9,2026-07-07,2026-07-07
-3390,Guilherme Derrite,PP,SAO PAULO,SP,escritorio,21,55952.16,2026-03-27,2026-10-08
-3390,Guilherme Derrite,PP,SAO PAULO,SP,presenca,50,11183.59,2026-05-18,2026-10-27
+3390,Guilherme Derrite,PP,SAO PAULO,SP,escritorio,24,63952.16,2026-03-27,2026-11-17
+3390,Guilherme Derrite,PP,SAO PAULO,SP,presenca,67,14742.47,2026-05-18,2026-11-26
 3390,Guilherme Derrite,PP,SAO ROQUE,SP,presenca,2,606.52,2026-07-18,2026-08-08
-3390,Guilherme Derrite,PP,SOROCABA,SP,presenca,3,1501.79,2026-03-13,2026-10-08
+3390,Guilherme Derrite,PP,SOROCABA,SP,presenca,4,1889.4,2026-03-13,2026-10-11
 3390,Guilherme Derrite,PP,VOTUPORANGA,SP,presenca,1,298.99,2026-07-30,2026-07-30
 1049,Ivan Valente,PSOL,AGUAS DA PRATA,SP,presenca,1,227.68,2025-03-20,2025-03-20
 1049,Ivan Valente,PSOL,BRASILIA,DF,escritorio,1,412.4,2025-02-17,2025-02-17
@@ -1006,25 +1013,26 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1669,Jefferson Campos,PL,ARACATUBA,SP,presenca,2,730.0,2026-02-24,2026-02-24
 1669,Jefferson Campos,PL,BALNEARIO CAMBORIU,SC,presenca,1,295.43,2026-07-22,2026-07-22
 1669,Jefferson Campos,PL,BARUERI,SP,presenca,1,70.0,2025-05-27,2025-05-27
-1669,Jefferson Campos,PL,BRASILIA,DF,escritorio,38,18993.4,2025-01-07,2026-07-01
+1669,Jefferson Campos,PL,BRASILIA,DF,escritorio,39,19343.4,2025-01-07,2026-08-17
 1669,Jefferson Campos,PL,BRASILIA,DF,presenca,14,2777.61,2025-01-30,2026-03-17
 1669,Jefferson Campos,PL,CAMPINAS,SP,escritorio,18,10921.46,2025-01-15,2026-07-19
 1669,Jefferson Campos,PL,INDAIATUBA,SP,presenca,1,200.0,2026-02-18,2026-02-18
 1669,Jefferson Campos,PL,ITARARE,SP,presenca,2,310.0,2026-04-03,2026-04-03
+1669,Jefferson Campos,PL,JUNDIAI,SP,presenca,1,150.0,2026-08-01,2026-08-01
 1669,Jefferson Campos,PL,LINS,SP,presenca,1,280.04,2026-02-24,2026-02-24
 1669,Jefferson Campos,PL,MOGI DAS CRUZES,SP,presenca,2,685.0,2026-05-09,2026-05-09
 1669,Jefferson Campos,PL,PIRAJU,SP,presenca,1,183.53,2026-03-14,2026-03-14
 1669,Jefferson Campos,PL,RIBEIRAO PRETO,SP,presenca,3,1427.63,2026-02-27,2026-02-28
 1669,Jefferson Campos,PL,SAO JOSE DO RIO PRETO,SP,presenca,2,1627.4,2026-02-27,2026-02-27
 1669,Jefferson Campos,PL,SAO PAULO,SP,escritorio,17,7058.03,2025-01-24,2026-07-28
-1669,Jefferson Campos,PL,SOROCABA,SP,escritorio,66,252017.08,2025-01-10,2026-07-20
-1669,Jefferson Campos,PL,SOROCABA,SP,presenca,36,84111.38,2025-01-02,2026-07-16
+1669,Jefferson Campos,PL,SOROCABA,SP,escritorio,67,258542.42,2025-01-10,2026-08-12
+1669,Jefferson Campos,PL,SOROCABA,SP,presenca,38,88015.51,2025-01-02,2026-08-17
 1669,Jefferson Campos,PL,TAQUARIVAI,SP,presenca,1,227.33,2025-08-01,2025-08-01
 1669,Jefferson Campos,PL,TUPA,SP,presenca,2,562.86,2026-03-31,2026-03-31
 1669,Jefferson Campos,PL,VOTUPORANGA,SP,presenca,2,498.99,2026-02-25,2026-02-25
 1853,Jilmar Tatto,PT,BAURU,SP,presenca,1,251.58,2026-02-20,2026-02-20
 1853,Jilmar Tatto,PT,BRASILIA,DF,escritorio,3,2354.1,2025-06-17,2025-12-09
-1853,Jilmar Tatto,PT,BRASILIA,DF,presenca,79,19356.76,2025-02-10,2026-10-28
+1853,Jilmar Tatto,PT,BRASILIA,DF,presenca,86,21142.36,2025-02-10,2026-11-26
 1853,Jilmar Tatto,PT,HOLAMBRA,SP,presenca,1,100.0,2026-04-17,2026-04-17
 1853,Jilmar Tatto,PT,ITARARE,SP,presenca,1,150.0,2026-02-19,2026-02-19
 1853,Jilmar Tatto,PT,PARDINHO,SP,presenca,1,145.91,2026-04-12,2026-04-12
@@ -1034,8 +1042,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2251,Jonas Donizette,PSB,AMPARO,SP,presenca,6,510.0,2026-02-23,2026-06-25
 2251,Jonas Donizette,PSB,ARAMINA,SP,presenca,1,236.19,2026-01-19,2026-01-19
 2251,Jonas Donizette,PSB,ARTUR NOGUEIRA,SP,presenca,1,161.53,2025-01-16,2025-01-16
-2251,Jonas Donizette,PSB,BRASILIA,DF,escritorio,13,1743.23,2025-02-10,2026-10-29
-2251,Jonas Donizette,PSB,BRASILIA,DF,presenca,141,23466.09,2025-01-10,2026-10-26
+2251,Jonas Donizette,PSB,BRASILIA,DF,escritorio,14,1803.03,2025-02-10,2026-11-09
+2251,Jonas Donizette,PSB,BRASILIA,DF,presenca,151,25498.26,2025-01-10,2026-11-30
 2251,Jonas Donizette,PSB,CACONDE,SP,presenca,16,2382.32,2025-01-10,2026-07-27
 2251,Jonas Donizette,PSB,CAIEIRAS,SP,presenca,1,275.78,2025-02-06,2025-02-06
 2251,Jonas Donizette,PSB,CAMPINAS,SP,escritorio,103,101239.0,2025-01-09,2026-09-11
@@ -1093,10 +1101,10 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3790,João Cury,MDB,BOCAINA,SP,presenca,1,290.29,2026-08-13,2026-08-13
 3790,João Cury,MDB,BOFETE,SP,presenca,1,85.0,2026-02-19,2026-02-19
 3790,João Cury,MDB,BOITUVA,SP,presenca,10,824.59,2025-04-07,2026-09-15
-3790,João Cury,MDB,BOTUCATU,SP,escritorio,92,105797.78,2025-03-27,2026-10-19
-3790,João Cury,MDB,BOTUCATU,SP,presenca,204,36240.0,2025-03-10,2026-10-26
-3790,João Cury,MDB,BRASILIA,DF,escritorio,9,1751.74,2025-04-15,2026-05-15
-3790,João Cury,MDB,BRASILIA,DF,presenca,25,3167.69,2025-04-09,2026-06-23
+3790,João Cury,MDB,BOTUCATU,SP,escritorio,95,111612.78,2025-03-27,2026-11-03
+3790,João Cury,MDB,BOTUCATU,SP,presenca,215,38220.41,2025-03-10,2026-11-24
+3790,João Cury,MDB,BRASILIA,DF,escritorio,11,2369.92,2025-04-15,2026-11-10
+3790,João Cury,MDB,BRASILIA,DF,presenca,29,3352.27,2025-04-09,2026-11-24
 3790,João Cury,MDB,BROTAS,SP,presenca,3,650.58,2026-04-09,2026-04-09
 3790,João Cury,MDB,CACAPAVA,SP,presenca,1,108.85,2025-07-12,2025-07-12
 3790,João Cury,MDB,CAMPINAS,SP,escritorio,18,3542.6,2025-05-13,2026-10-14
@@ -1161,8 +1169,9 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3790,João Cury,MDB,SAO JOSE DOS CAMPOS,SP,presenca,3,1450.0,2026-07-14,2026-07-14
 3790,João Cury,MDB,SAO LUIZ DO PARAITINGA,SP,presenca,1,180.05,2026-07-07,2026-07-07
 3790,João Cury,MDB,SAO MANUEL,SP,presenca,1,19.0,2025-09-15,2025-09-15
-3790,João Cury,MDB,SAO PAULO,SP,escritorio,23,55209.4,2025-06-10,2026-10-09
-3790,João Cury,MDB,SAO PAULO,SP,presenca,74,9545.71,2025-02-20,2026-09-30
+3790,João Cury,MDB,SAO PAULO,SP,escritorio,24,64209.4,2025-06-10,2026-11-01
+3790,João Cury,MDB,SAO PAULO,SP,presenca,77,10063.53,2025-02-20,2026-11-06
+3790,João Cury,MDB,SAO PEDRO DO TURVO,SP,presenca,1,234.61,2026-11-02,2026-11-02
 3790,João Cury,MDB,SAO ROQUE,SP,presenca,6,500.25,2025-02-08,2026-09-30
 3790,João Cury,MDB,TANABI,SP,presenca,2,350.0,2026-09-03,2026-09-03
 3790,João Cury,MDB,TAQUARITINGA,SP,presenca,2,620.0,2026-09-09,2026-09-09
@@ -1209,8 +1218,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3657,Juliana Cardoso,PT,SAO CAETANO DO SUL,SP,presenca,7,1805.82,2025-08-27,2026-05-12
 3657,Juliana Cardoso,PT,SAO JOAQUIM DA BARRA,SP,presenca,1,189.02,2025-06-06,2025-06-06
 3657,Juliana Cardoso,PT,SAO JOSE DO RIO PRETO,SP,presenca,1,241.22,2026-09-05,2026-09-05
-3657,Juliana Cardoso,PT,SAO PAULO,SP,escritorio,159,217701.31,2025-01-01,2026-10-15
-3657,Juliana Cardoso,PT,SAO PAULO,SP,presenca,79,85432.43,2025-01-24,2026-10-08
+3657,Juliana Cardoso,PT,SAO PAULO,SP,escritorio,162,231863.21,2025-01-01,2026-11-15
+3657,Juliana Cardoso,PT,SAO PAULO,SP,presenca,122,93929.61,2025-01-24,2026-10-31
 3657,Juliana Cardoso,PT,SOROCABA,SP,presenca,1,149.24,2025-04-26,2025-04-26
 3657,Juliana Cardoso,PT,TARUMA,SP,presenca,1,258.04,2026-04-08,2026-04-08
 3657,Juliana Cardoso,PT,TAUBATE,SP,presenca,1,245.75,2025-01-12,2025-01-12
@@ -1219,52 +1228,54 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3657,Juliana Cardoso,PT,UBERLANDIA,MG,presenca,2,593.71,2025-02-13,2025-05-21
 3657,Juliana Cardoso,PT,VALINHOS,SP,presenca,1,166.83,2025-02-15,2025-02-15
 3589,Kiko Celeguim,PT,BAURU,SP,presenca,3,1880.0,2026-02-25,2026-03-02
-3589,Kiko Celeguim,PT,BRASILIA,DF,escritorio,46,30651.7,2025-01-02,2026-10-23
-3589,Kiko Celeguim,PT,BRASILIA,DF,presenca,29,6721.79,2025-02-05,2026-10-27
+3589,Kiko Celeguim,PT,BRASILIA,DF,escritorio,48,32045.5,2025-01-02,2026-11-23
+3589,Kiko Celeguim,PT,BRASILIA,DF,presenca,31,7342.15,2025-02-05,2026-12-03
 3589,Kiko Celeguim,PT,CAIEIRAS,SP,escritorio,14,93717.25,2025-01-23,2026-03-26
-3589,Kiko Celeguim,PT,CAMPINAS,SP,escritorio,25,6336.49,2025-01-06,2026-10-07
+3589,Kiko Celeguim,PT,CAMPINAS,SP,escritorio,26,6785.0,2025-01-06,2026-10-08
 3589,Kiko Celeguim,PT,CARAGUATATUBA,SP,presenca,3,1191.77,2026-03-06,2026-03-06
-3589,Kiko Celeguim,PT,FRANCO DA ROCHA,SP,escritorio,17,1861.6,2025-04-25,2026-09-25
-3589,Kiko Celeguim,PT,FRANCO DA ROCHA,SP,presenca,69,75061.48,2025-01-24,2026-09-30
+3589,Kiko Celeguim,PT,FRANCO DA ROCHA,SP,escritorio,18,2061.6,2025-04-25,2026-11-05
+3589,Kiko Celeguim,PT,FRANCO DA ROCHA,SP,presenca,94,78894.32,2025-01-24,2026-10-31
 3589,Kiko Celeguim,PT,IPAMERI,GO,presenca,1,200.05,2025-02-20,2025-02-20
 3589,Kiko Celeguim,PT,ITAPEVA,SP,presenca,3,420.0,2025-04-06,2025-04-06
 3589,Kiko Celeguim,PT,JAU,SP,presenca,4,922.0,2025-04-05,2025-04-09
 3589,Kiko Celeguim,PT,OURINHOS,SP,presenca,3,865.98,2025-04-02,2025-04-02
 3589,Kiko Celeguim,PT,SALES OLIVEIRA,SP,presenca,1,287.56,2025-02-20,2025-02-20
 3589,Kiko Celeguim,PT,SALVADOR,BA,presenca,1,2048.2,2026-02-07,2026-02-07
-3589,Kiko Celeguim,PT,SAO PAULO,SP,escritorio,51,264992.39,2025-01-02,2026-10-23
+3589,Kiko Celeguim,PT,SAO PAULO,SP,escritorio,55,285082.69,2025-01-02,2026-11-26
 3589,Kiko Celeguim,PT,SOROCABA,SP,presenca,3,1119.84,2026-03-05,2026-03-09
 3354,Kim Kataguiri,MISSÃO,BRASILIA,DF,escritorio,3,1519.8,2025-07-01,2026-05-06
-3354,Kim Kataguiri,MISSÃO,SAO PAULO,SP,escritorio,74,138078.6,2025-01-18,2026-10-22
+3354,Kim Kataguiri,MISSÃO,SAO PAULO,SP,escritorio,78,138630.77,2025-01-18,2026-11-07
 3351,Luiz Carlos Motta,PL,ABADIANIA,GO,presenca,1,286.52,2026-06-19,2026-06-19
 3351,Luiz Carlos Motta,PL,AGUDOS,SP,presenca,1,305.38,2026-04-01,2026-04-01
 3351,Luiz Carlos Motta,PL,ANDRADINA,SP,presenca,1,200.02,2026-02-28,2026-02-28
 3351,Luiz Carlos Motta,PL,APARECIDA DE GOIANIA,GO,presenca,1,270.0,2026-06-19,2026-06-19
 3351,Luiz Carlos Motta,PL,ARACARIGUAMA,SP,presenca,1,257.59,2025-09-04,2025-09-04
 3351,Luiz Carlos Motta,PL,ARARAQUARA,SP,presenca,5,1293.48,2025-07-20,2026-06-11
-3351,Luiz Carlos Motta,PL,AVARE,SP,presenca,7,1905.48,2025-05-30,2026-08-06
+3351,Luiz Carlos Motta,PL,AVARE,SP,presenca,8,2205.52,2025-05-30,2026-11-19
 3351,Luiz Carlos Motta,PL,BADY BASSITT,SP,presenca,2,509.96,2026-03-06,2026-09-04
 3351,Luiz Carlos Motta,PL,BARRETOS,SP,presenca,1,200.0,2025-06-06,2025-06-06
 3351,Luiz Carlos Motta,PL,BARUERI,SP,presenca,1,250.03,2026-05-29,2026-05-29
 3351,Luiz Carlos Motta,PL,BASTOS,SP,presenca,1,288.03,2025-02-15,2025-02-15
 3351,Luiz Carlos Motta,PL,BAURU,SP,presenca,2,546.33,2025-03-15,2026-09-17
 3351,Luiz Carlos Motta,PL,BERTIOGA,SP,presenca,2,525.06,2025-04-21,2026-06-03
-3351,Luiz Carlos Motta,PL,BRASILIA,DF,escritorio,28,18304.6,2025-01-08,2026-11-03
-3351,Luiz Carlos Motta,PL,BRASILIA,DF,presenca,89,13258.45,2025-01-28,2026-11-03
+3351,Luiz Carlos Motta,PL,BRASILIA,DF,escritorio,30,19964.6,2025-01-08,2026-11-06
+3351,Luiz Carlos Motta,PL,BRASILIA,DF,presenca,93,13964.64,2025-01-28,2026-11-24
 3351,Luiz Carlos Motta,PL,BRODOWSKI,SP,presenca,1,244.27,2025-03-28,2025-03-28
 3351,Luiz Carlos Motta,PL,BURITAMA,SP,presenca,1,280.1,2026-04-19,2026-04-19
 3351,Luiz Carlos Motta,PL,CABRALIA PAULISTA,SP,presenca,1,279.03,2025-10-10,2025-10-10
 3351,Luiz Carlos Motta,PL,CAIEIRAS,SP,presenca,4,1167.02,2025-03-28,2026-08-22
 3351,Luiz Carlos Motta,PL,CAJAMAR,SP,presenca,1,306.0,2026-03-12,2026-03-12
 3351,Luiz Carlos Motta,PL,CATIGUA,SP,presenca,1,277.89,2026-06-03,2026-06-03
-3351,Luiz Carlos Motta,PL,DIADEMA,SP,presenca,3,791.83,2025-01-07,2025-11-19
+3351,Luiz Carlos Motta,PL,CESARIO LANGE,SP,presenca,1,304.28,2026-11-12,2026-11-12
+3351,Luiz Carlos Motta,PL,DIADEMA,SP,presenca,4,991.85,2025-01-07,2026-10-07
 3351,Luiz Carlos Motta,PL,GOIATUBA,GO,presenca,2,474.95,2025-02-19,2025-02-19
 3351,Luiz Carlos Motta,PL,GUAIRA,SP,presenca,1,339.53,2026-01-22,2026-01-22
 3351,Luiz Carlos Motta,PL,HORTOLANDIA,SP,presenca,1,200.0,2026-09-28,2026-09-28
 3351,Luiz Carlos Motta,PL,ITUPEVA,SP,presenca,2,685.03,2025-01-02,2025-09-14
-3351,Luiz Carlos Motta,PL,JUNDIAI,SP,presenca,1,221.76,2025-04-27,2025-04-27
+3351,Luiz Carlos Motta,PL,JUNDIAI,SP,presenca,2,503.86,2025-04-27,2026-10-11
 3351,Luiz Carlos Motta,PL,MARILIA,SP,presenca,2,614.45,2025-12-19,2026-01-07
 3351,Luiz Carlos Motta,PL,MATAO,SP,presenca,2,577.82,2025-11-13,2026-04-23
+3351,Luiz Carlos Motta,PL,NOVO HORIZONTE,SP,presenca,1,226.06,2026-11-05,2026-11-05
 3351,Luiz Carlos Motta,PL,ORLANDIA,SP,presenca,1,289.04,2026-09-03,2026-09-03
 3351,Luiz Carlos Motta,PL,PARDINHO,SP,presenca,5,1390.24,2025-07-23,2026-02-27
 3351,Luiz Carlos Motta,PL,PEABIRU,PR,presenca,1,165.02,2025-09-18,2025-09-18
@@ -1273,7 +1284,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3351,Luiz Carlos Motta,PL,PRATANIA,SP,presenca,1,207.04,2025-05-01,2025-05-01
 3351,Luiz Carlos Motta,PL,SANTA BARBARA D'OESTE,SP,presenca,4,986.49,2025-06-13,2026-06-07
 3351,Luiz Carlos Motta,PL,SAO BERNARDO DO CAMPO,SP,presenca,1,370.11,2026-01-12,2026-01-12
-3351,Luiz Carlos Motta,PL,SAO CARLOS,SP,presenca,9,2499.87,2025-03-13,2026-04-10
+3351,Luiz Carlos Motta,PL,SAO CARLOS,SP,presenca,10,2721.85,2025-03-13,2026-10-21
 3351,Luiz Carlos Motta,PL,SAO JOSE DA BELA VISTA,SP,presenca,1,230.08,2025-10-17,2025-10-17
 3351,Luiz Carlos Motta,PL,SAO JOSE DO RIO PRETO,SP,presenca,22,4911.46,2025-01-24,2026-10-05
 3351,Luiz Carlos Motta,PL,SAO JOSE DOS CAMPOS,SP,presenca,1,467.31,2026-08-28,2026-08-28
@@ -1281,7 +1292,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3351,Luiz Carlos Motta,PL,SERTAOZINHO,SP,presenca,1,377.43,2025-05-14,2025-05-14
 3351,Luiz Carlos Motta,PL,TAQUARITINGA,SP,presenca,1,226.0,2026-08-13,2026-08-13
 3351,Luiz Carlos Motta,PL,TARUMA,SP,presenca,1,250.04,2026-05-29,2026-05-29
-3351,Luiz Carlos Motta,PL,TAUBATE,SP,presenca,1,250.05,2026-10-05,2026-10-05
+3351,Luiz Carlos Motta,PL,TAUBATE,SP,presenca,2,534.37,2026-10-05,2026-10-30
 3351,Luiz Carlos Motta,PL,TUPA,SP,presenca,1,215.04,2025-07-24,2025-07-24
 3351,Luiz Carlos Motta,PL,VALINHOS,SP,presenca,1,325.02,2026-08-26,2026-08-26
 3351,Luiz Carlos Motta,PL,VOTUPORANGA,SP,presenca,1,230.02,2025-07-31,2025-07-31
@@ -1299,38 +1310,45 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1402,Luiza Erundina,PSOL,ARAGUARI,MG,presenca,1,223.94,2026-01-11,2026-01-11
 1402,Luiza Erundina,PSOL,ARAMINA,SP,presenca,1,215.93,2025-01-16,2025-01-16
 1402,Luiza Erundina,PSOL,BRASILIA,DF,escritorio,10,3402.36,2025-01-30,2026-10-15
-1402,Luiza Erundina,PSOL,BRASILIA,DF,presenca,124,30367.03,2025-01-09,2026-10-15
+1402,Luiza Erundina,PSOL,BRASILIA,DF,presenca,131,31907.33,2025-01-09,2026-11-26
 1402,Luiza Erundina,PSOL,CAMPINA GRANDE,PB,presenca,2,1783.98,2025-12-04,2025-12-04
 1402,Luiza Erundina,PSOL,CAMPINAS,SP,presenca,1,236.36,2026-10-05,2026-10-05
-1402,Luiza Erundina,PSOL,CRISTALINA,GO,presenca,2,395.99,2026-01-18,2026-10-02
+1402,Luiza Erundina,PSOL,CORDEIROPOLIS,SP,presenca,1,202.72,2026-10-23,2026-10-23
+1402,Luiza Erundina,PSOL,CRISTALINA,GO,presenca,4,749.49,2026-01-18,2026-10-26
+1402,Luiza Erundina,PSOL,FRANCA,SP,presenca,1,145.62,2026-10-25,2026-10-25
 1402,Luiza Erundina,PSOL,ITUVERAVA,SP,presenca,1,219.47,2026-10-03,2026-10-03
 1402,Luiza Erundina,PSOL,JOAO PESSOA,PB,presenca,7,12458.4,2025-07-29,2025-12-31
-1402,Luiza Erundina,PSOL,LONDRINA,PR,escritorio,18,1202.17,2025-02-12,2026-09-09
+1402,Luiza Erundina,PSOL,LONDRINA,PR,escritorio,19,1377.54,2025-02-12,2026-10-19
+1402,Luiza Erundina,PSOL,PIRASSUNUNGA,SP,presenca,1,136.57,2026-10-26,2026-10-26
+1402,Luiza Erundina,PSOL,RECIFE,PE,presenca,2,2146.2,2026-11-07,2026-11-09
 1402,Luiza Erundina,PSOL,RIBEIRAO PRETO,SP,presenca,2,392.28,2026-01-18,2026-05-11
-1402,Luiza Erundina,PSOL,SAO PAULO,SP,escritorio,117,190276.64,2024-12-11,2026-10-01
-1402,Luiza Erundina,PSOL,SAO PAULO,SP,presenca,34,95549.29,2025-01-07,2026-10-11
-1402,Luiza Erundina,PSOL,UBERABA,MG,presenca,7,1796.7,2025-01-26,2026-10-07
+1402,Luiza Erundina,PSOL,SAO PAULO,SP,escritorio,121,198955.62,2024-12-11,2026-11-09
+1402,Luiza Erundina,PSOL,SAO PAULO,SP,presenca,42,104803.61,2025-01-07,2026-11-17
+1402,Luiza Erundina,PSOL,UBERABA,MG,presenca,9,2115.95,2025-01-26,2026-10-26
 3593,Marangoni,PODE,ASSIS,SP,presenca,1,411.53,2025-01-29,2025-01-29
-3593,Marangoni,PODE,BRASILIA,DF,escritorio,49,37431.27,2025-01-08,2026-10-18
-3593,Marangoni,PODE,BRASILIA,DF,presenca,122,33286.0,2025-01-20,2026-11-01
+3593,Marangoni,PODE,BRASILIA,DF,escritorio,51,38981.27,2025-01-08,2026-11-17
+3593,Marangoni,PODE,BRASILIA,DF,presenca,135,36235.76,2025-01-20,2026-11-24
 3593,Marangoni,PODE,CAMPO ALEGRE DE GOIAS,GO,presenca,1,250.01,2026-03-06,2026-03-06
 3593,Marangoni,PODE,CATALAO,GO,presenca,1,210.04,2026-03-07,2026-03-07
 3593,Marangoni,PODE,GOIANIA,GO,presenca,1,600.07,2026-10-09,2026-10-09
 3593,Marangoni,PODE,GUARULHOS,SP,presenca,1,605.71,2025-02-10,2025-02-10
 3593,Marangoni,PODE,OLIMPIA,SP,presenca,2,462.44,2026-03-07,2026-03-07
-3593,Marangoni,PODE,PARDINHO,SP,presenca,1,427.44,2026-10-13,2026-10-13
+3593,Marangoni,PODE,PARDINHO,SP,presenca,3,1020.59,2026-10-13,2026-11-04
+3593,Marangoni,PODE,PRESIDENTE PRUDENTE,SP,presenca,2,429.27,2026-10-30,2026-11-17
 3593,Marangoni,PODE,SANTA CRUZ DO RIO PARDO,SP,presenca,1,400.8,2026-10-05,2026-10-05
-3593,Marangoni,PODE,SANTO ANDRE,SP,presenca,26,104919.81,2025-01-16,2026-10-01
+3593,Marangoni,PODE,SANTO ANDRE,SP,presenca,27,108719.16,2025-01-16,2026-11-03
 3593,Marangoni,PODE,SANTO ANTONIO DO DESCOBERTO,GO,presenca,4,981.74,2025-06-28,2025-11-18
 3593,Marangoni,PODE,SAO BERNARDO DO CAMPO,SP,presenca,1,441.04,2025-01-27,2025-01-27
+3593,Marangoni,PODE,SAO CAETANO DO SUL,SP,presenca,1,272.24,2026-11-22,2026-11-22
+3593,Marangoni,PODE,SAO PAULO,SP,presenca,1,414.53,2026-10-22,2026-10-22
 3593,Marangoni,PODE,VALPARAISO DE GOIAS,GO,presenca,1,440.74,2026-09-26,2026-09-26
-3061,Marcio Alvino,PL,JACAREI,SP,escritorio,23,13948.44,2024-12-17,2026-10-01
+3061,Marcio Alvino,PL,JACAREI,SP,escritorio,24,14566.74,2024-12-17,2026-11-04
 3061,Marcio Alvino,PL,SAO PAULO,SP,escritorio,21,2112.45,2025-01-28,2026-09-28
 3277,Marcos Pereira,REPUBLICANOS,AMERICANA,SP,presenca,1,477.92,2026-01-22,2026-01-22
 3277,Marcos Pereira,REPUBLICANOS,ARARAQUARA,SP,presenca,1,400.0,2026-08-27,2026-08-27
 3277,Marcos Pereira,REPUBLICANOS,AVARE,SP,presenca,1,392.0,2026-09-27,2026-09-27
 3277,Marcos Pereira,REPUBLICANOS,BAURU,SP,presenca,1,402.9,2026-02-10,2026-02-10
-3277,Marcos Pereira,REPUBLICANOS,BRASILIA,DF,escritorio,29,15735.6,2025-01-08,2026-09-02
+3277,Marcos Pereira,REPUBLICANOS,BRASILIA,DF,escritorio,30,16133.1,2025-01-08,2026-11-25
 3277,Marcos Pereira,REPUBLICANOS,FRANCA,SP,presenca,5,4106.9,2025-05-26,2026-09-05
 3277,Marcos Pereira,REPUBLICANOS,ITAPEVA,SP,presenca,3,1440.0,2025-08-15,2026-07-26
 3277,Marcos Pereira,REPUBLICANOS,ITATIAIA,RJ,presenca,1,410.0,2026-07-31,2026-07-31
@@ -1343,21 +1361,21 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3277,Marcos Pereira,REPUBLICANOS,SAO CARLOS,SP,presenca,1,372.75,2026-01-23,2026-01-23
 3277,Marcos Pereira,REPUBLICANOS,SAO JOSE DO RIO PRETO,SP,presenca,5,5415.04,2025-03-29,2026-08-06
 3277,Marcos Pereira,REPUBLICANOS,SAO JOSE DOS CAMPOS,SP,presenca,1,919.05,2026-08-05,2026-08-05
-3277,Marcos Pereira,REPUBLICANOS,SAO PAULO,SP,presenca,30,18711.94,2025-01-03,2026-06-16
+3277,Marcos Pereira,REPUBLICANOS,SAO PAULO,SP,presenca,36,23565.58,2025-01-03,2026-11-06
 3277,Marcos Pereira,REPUBLICANOS,SOROCABA,SP,presenca,3,2140.64,2026-03-02,2026-07-23
-3277,Marcos Pereira,REPUBLICANOS,VINHEDO,SP,presenca,7,2475.19,2025-04-04,2026-07-01
+3277,Marcos Pereira,REPUBLICANOS,VINHEDO,SP,presenca,9,3124.03,2025-04-04,2026-11-04
 3360,Maria Rosas,REPUBLICANOS,AMERICANA,SP,presenca,1,309.62,2025-03-16,2025-03-16
 3360,Maria Rosas,REPUBLICANOS,ARACARIGUAMA,SP,presenca,2,542.59,2025-08-15,2025-10-19
 3360,Maria Rosas,REPUBLICANOS,ARARAS,SP,presenca,1,291.05,2026-06-21,2026-06-21
 3360,Maria Rosas,REPUBLICANOS,AREALVA,SP,presenca,1,100.0,2026-08-13,2026-08-13
 3360,Maria Rosas,REPUBLICANOS,ASSIS,SP,presenca,4,1348.85,2026-06-13,2026-07-22
-3360,Maria Rosas,REPUBLICANOS,BARIRI,SP,presenca,59,7504.77,2025-01-27,2026-08-30
-3360,Maria Rosas,REPUBLICANOS,BRASILIA,DF,escritorio,28,19753.72,2025-01-08,2026-10-21
-3360,Maria Rosas,REPUBLICANOS,BRASILIA,DF,presenca,60,11507.07,2025-02-01,2026-10-30
+3360,Maria Rosas,REPUBLICANOS,BARIRI,SP,presenca,62,8057.77,2025-01-27,2026-11-15
+3360,Maria Rosas,REPUBLICANOS,BRASILIA,DF,escritorio,29,20503.72,2025-01-08,2026-10-21
+3360,Maria Rosas,REPUBLICANOS,BRASILIA,DF,presenca,64,12357.07,2025-02-01,2026-11-30
 3360,Maria Rosas,REPUBLICANOS,CAIEIRAS,SP,presenca,1,274.66,2025-08-18,2025-08-18
 3360,Maria Rosas,REPUBLICANOS,CAMPINAS,SP,presenca,2,699.92,2025-01-02,2025-04-27
 3360,Maria Rosas,REPUBLICANOS,DIADEMA,SP,presenca,2,653.43,2026-06-27,2026-07-26
-3360,Maria Rosas,REPUBLICANOS,GUARULHOS,SP,escritorio,8,4130.32,2026-07-07,2026-10-02
+3360,Maria Rosas,REPUBLICANOS,GUARULHOS,SP,escritorio,10,5144.54,2026-07-07,2026-11-04
 3360,Maria Rosas,REPUBLICANOS,ITANHAEM,SP,presenca,2,300.0,2026-08-21,2026-08-25
 3360,Maria Rosas,REPUBLICANOS,ITAPECERICA DA SERRA,SP,presenca,8,1400.0,2025-01-19,2026-10-18
 3360,Maria Rosas,REPUBLICANOS,ITIRAPINA,SP,presenca,2,674.09,2025-07-19,2025-09-29
@@ -1372,21 +1390,21 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3360,Maria Rosas,REPUBLICANOS,MIRASSOL,SP,presenca,1,54.4,2025-09-12,2025-09-12
 3360,Maria Rosas,REPUBLICANOS,MOGI MIRIM,SP,presenca,1,307.15,2025-10-10,2025-10-10
 3360,Maria Rosas,REPUBLICANOS,NOVA ODESSA,SP,presenca,1,290.92,2025-02-17,2025-02-17
-3360,Maria Rosas,REPUBLICANOS,PALMEIRA D'OESTE,SP,presenca,79,11050.39,2025-01-16,2026-10-12
-3360,Maria Rosas,REPUBLICANOS,PALMITAL,SP,presenca,70,10711.04,2025-01-16,2026-10-03
+3360,Maria Rosas,REPUBLICANOS,PALMEIRA D'OESTE,SP,presenca,83,11650.39,2025-01-16,2026-10-30
+3360,Maria Rosas,REPUBLICANOS,PALMITAL,SP,presenca,72,11111.04,2025-01-16,2026-11-12
 3360,Maria Rosas,REPUBLICANOS,PARDINHO,SP,presenca,1,308.82,2025-11-03,2025-11-03
-3360,Maria Rosas,REPUBLICANOS,PERUIBE,SP,presenca,56,7657.3,2025-01-16,2026-10-26
+3360,Maria Rosas,REPUBLICANOS,PERUIBE,SP,presenca,58,7957.3,2025-01-16,2026-11-08
 3360,Maria Rosas,REPUBLICANOS,PIEDADE,SP,presenca,1,232.0,2025-09-08,2025-09-08
-3360,Maria Rosas,REPUBLICANOS,POCOS DE CALDAS,MG,presenca,1,667.87,2026-07-15,2026-07-15
+3360,Maria Rosas,REPUBLICANOS,POCOS DE CALDAS,MG,presenca,2,5332.87,2026-07-15,2026-08-25
 3360,Maria Rosas,REPUBLICANOS,PRAIA GRANDE,SP,presenca,4,811.41,2025-07-27,2026-08-27
 3360,Maria Rosas,REPUBLICANOS,QUELUZ,SP,presenca,1,188.65,2025-12-21,2025-12-21
-3360,Maria Rosas,REPUBLICANOS,RIO CLARO,SP,presenca,78,11035.32,2025-01-23,2026-09-28
+3360,Maria Rosas,REPUBLICANOS,RIO CLARO,SP,presenca,80,11330.55,2025-01-23,2026-11-10
 3360,Maria Rosas,REPUBLICANOS,SANTA BARBARA D'OESTE,SP,presenca,1,332.03,2026-01-11,2026-01-11
 3360,Maria Rosas,REPUBLICANOS,SANTO ANDRE,SP,presenca,2,422.5,2026-08-20,2026-08-26
 3360,Maria Rosas,REPUBLICANOS,SANTOS,SP,presenca,4,2229.83,2025-10-30,2026-08-26
 3360,Maria Rosas,REPUBLICANOS,SAO BERNARDO DO CAMPO,SP,presenca,1,150.0,2025-04-13,2025-04-13
-3360,Maria Rosas,REPUBLICANOS,SAO PAULO,SP,escritorio,88,101406.75,2025-01-02,2026-10-11
-3360,Maria Rosas,REPUBLICANOS,SAO PAULO,SP,presenca,116,29832.9,2025-01-11,2026-10-27
+3360,Maria Rosas,REPUBLICANOS,SAO PAULO,SP,escritorio,93,106006.51,2025-01-02,2026-11-11
+3360,Maria Rosas,REPUBLICANOS,SAO PAULO,SP,presenca,120,31043.15,2025-01-11,2026-11-27
 3360,Maria Rosas,REPUBLICANOS,SAO ROQUE,SP,presenca,1,302.55,2025-03-22,2025-03-22
 3360,Maria Rosas,REPUBLICANOS,SOROCABA,SP,presenca,5,1444.57,2025-01-16,2025-05-07
 3360,Maria Rosas,REPUBLICANOS,SUMARE,SP,presenca,1,295.76,2025-03-07,2025-03-07
@@ -1413,15 +1431,15 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3652,Marina Silva,REDE,SANTA BARBARA D'OESTE,SP,presenca,2,209.82,2026-04-30,2026-07-23
 3652,Marina Silva,REDE,SANTOS,SP,presenca,2,226.21,2026-05-22,2026-05-22
 3652,Marina Silva,REDE,SAO CARLOS,SP,presenca,1,102.63,2026-08-20,2026-08-20
-3652,Marina Silva,REDE,SAO PAULO,SP,escritorio,6,1661.8,2026-07-13,2026-09-18
+3652,Marina Silva,REDE,SAO PAULO,SP,escritorio,9,10290.85,2026-07-13,2026-11-06
 3652,Marina Silva,REDE,SAO PAULO,SP,presenca,58,12369.32,2026-04-17,2026-09-28
 3652,Marina Silva,REDE,VALPARAISO DE GOIAS,GO,presenca,1,179.02,2026-04-28,2026-04-28
 3652,Marina Silva,REDE,VINHEDO,SP,presenca,2,107.78,2026-05-28,2026-05-28
-3641,Mario Frias,PL,ALEXANIA,GO,presenca,1,326.22,2026-10-28,2026-10-28
+3641,Mario Frias,PL,ALEXANIA,GO,presenca,2,561.45,2026-10-28,2026-11-25
 3641,Mario Frias,PL,ANAPOLIS,GO,presenca,1,251.97,2026-04-23,2026-04-23
 3641,Mario Frias,PL,BRASILIA,DF,escritorio,1,365.0,2025-10-08,2025-10-08
-3641,Mario Frias,PL,BRASILIA,DF,presenca,211,51632.46,2025-01-02,2026-10-24
-3641,Mario Frias,PL,CAMPINAS,SP,escritorio,2,741.66,2026-09-08,2026-10-07
+3641,Mario Frias,PL,BRASILIA,DF,presenca,222,54252.12,2025-01-02,2026-11-19
+3641,Mario Frias,PL,CAMPINAS,SP,escritorio,3,973.55,2026-09-08,2026-11-06
 3641,Mario Frias,PL,CAMPINAS,SP,presenca,1,496.05,2025-05-16,2025-05-16
 3641,Mario Frias,PL,CRISTALINA,GO,presenca,2,370.85,2026-10-14,2026-10-14
 3641,Mario Frias,PL,INDAIATUBA,SP,presenca,2,820.0,2025-06-09,2025-06-09
@@ -1433,7 +1451,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3641,Mario Frias,PL,SAO PAULO,SP,escritorio,18,123424.39,2025-01-28,2026-10-07
 3641,Mario Frias,PL,SAO PAULO,SP,presenca,4,2334.76,2025-05-20,2026-01-28
 3641,Mario Frias,PL,TAUBATE,SP,presenca,1,506.72,2025-04-30,2025-04-30
-3641,Mario Frias,PL,UBERLANDIA,MG,presenca,3,1007.55,2026-06-01,2026-10-14
+3641,Mario Frias,PL,UBERLANDIA,MG,presenca,4,1307.03,2026-06-01,2026-10-14
 3641,Mario Frias,PL,VALINHOS,SP,presenca,1,417.53,2025-01-03,2025-01-03
 2995,Miguel Lombardi,PL,AGUDOS,SP,presenca,1,152.04,2025-03-22,2025-03-22
 2995,Miguel Lombardi,PL,AMERICANA,SP,presenca,1,166.58,2025-04-02,2025-04-02
@@ -1442,40 +1460,41 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2995,Miguel Lombardi,PL,BARRETOS,SP,presenca,3,938.17,2025-03-07,2025-03-11
 2995,Miguel Lombardi,PL,BAURU,SP,presenca,2,267.05,2025-05-10,2025-07-19
 2995,Miguel Lombardi,PL,BRASILIA,DF,escritorio,1,6588.0,2025-12-03,2025-12-03
-2995,Miguel Lombardi,PL,BRASILIA,DF,presenca,33,11992.46,2025-02-01,2026-10-17
+2995,Miguel Lombardi,PL,BRASILIA,DF,presenca,36,13289.94,2025-02-01,2026-12-01
 2995,Miguel Lombardi,PL,BROTAS,SP,presenca,2,222.41,2025-06-10,2025-12-12
 2995,Miguel Lombardi,PL,CACAPAVA,SP,presenca,1,168.22,2025-02-08,2025-02-08
 2995,Miguel Lombardi,PL,CAIEIRAS,SP,presenca,2,340.74,2025-07-08,2026-05-21
-2995,Miguel Lombardi,PL,CAMPINAS,SP,escritorio,19,10662.46,2025-01-21,2026-09-24
+2995,Miguel Lombardi,PL,CAMPINAS,SP,escritorio,20,11099.07,2025-01-21,2026-09-24
 2995,Miguel Lombardi,PL,CAMPINAS,SP,presenca,3,423.23,2025-05-26,2026-05-25
 2995,Miguel Lombardi,PL,CORDEIROPOLIS,SP,presenca,2,269.29,2025-05-31,2026-04-21
+2995,Miguel Lombardi,PL,GUARULHOS,SP,presenca,1,50.0,2026-10-21,2026-10-21
 2995,Miguel Lombardi,PL,IBATE,SP,presenca,1,100.0,2025-12-18,2025-12-18
 2995,Miguel Lombardi,PL,ITU,SP,presenca,1,113.72,2025-10-08,2025-10-08
 2995,Miguel Lombardi,PL,ITUPEVA,SP,presenca,1,100.0,2025-09-23,2025-09-23
-2995,Miguel Lombardi,PL,LIMEIRA,SP,escritorio,92,137969.35,2025-01-03,2026-10-21
-2995,Miguel Lombardi,PL,LIMEIRA,SP,presenca,315,46487.81,2025-02-01,2026-07-11
+2995,Miguel Lombardi,PL,LIMEIRA,SP,escritorio,93,142325.24,2025-01-03,2026-11-17
+2995,Miguel Lombardi,PL,LIMEIRA,SP,presenca,330,48558.73,2025-02-01,2026-11-11
 2995,Miguel Lombardi,PL,MIRASSOL,SP,presenca,2,214.95,2026-02-02,2026-02-19
 2995,Miguel Lombardi,PL,PIRACICABA,SP,presenca,1,100.0,2025-02-09,2025-02-09
 2995,Miguel Lombardi,PL,PORTO FERREIRA,SP,presenca,1,100.0,2025-12-17,2025-12-17
 2995,Miguel Lombardi,PL,RIO CLARO,SP,presenca,1,166.04,2025-02-25,2025-02-25
-2995,Miguel Lombardi,PL,SANTA BARBARA D'OESTE,SP,presenca,12,1471.75,2025-02-02,2026-07-05
+2995,Miguel Lombardi,PL,SANTA BARBARA D'OESTE,SP,presenca,14,1622.05,2025-02-02,2026-10-21
 2995,Miguel Lombardi,PL,SAO CARLOS,SP,presenca,2,282.64,2025-02-15,2025-12-29
 2995,Miguel Lombardi,PL,SAO JOSE DO RIO PRETO,SP,presenca,1,116.02,2026-01-05,2026-01-05
 2995,Miguel Lombardi,PL,SAO PAULO,SP,presenca,4,578.3,2025-03-25,2026-06-20
 2995,Miguel Lombardi,PL,TANABI,SP,presenca,2,264.55,2025-07-09,2026-01-29
-2004,Milton Vieira,REPUBLICANOS,BRASILIA,DF,presenca,22,3023.0,2026-04-07,2026-07-21
+2004,Milton Vieira,REPUBLICANOS,BRASILIA,DF,presenca,30,4342.27,2026-04-07,2026-11-23
 2004,Milton Vieira,REPUBLICANOS,CAMPINAS,SP,presenca,1,259.89,2026-06-04,2026-06-04
 2004,Milton Vieira,REPUBLICANOS,GUARAREMA,SP,presenca,4,713.05,2026-04-12,2026-06-30
 2004,Milton Vieira,REPUBLICANOS,GUARULHOS,SP,presenca,1,200.0,2026-04-30,2026-04-30
 2004,Milton Vieira,REPUBLICANOS,RIBEIRAO PRETO,SP,presenca,1,212.61,2026-04-11,2026-04-11
-2004,Milton Vieira,REPUBLICANOS,SAO JOSE DOS CAMPOS,SP,escritorio,1,1435.1,2026-06-25,2026-06-25
+2004,Milton Vieira,REPUBLICANOS,SAO JOSE DOS CAMPOS,SP,escritorio,2,2560.1,2026-06-25,2026-11-08
 2004,Milton Vieira,REPUBLICANOS,SAO JOSE DOS CAMPOS,SP,presenca,23,2998.59,2026-04-28,2026-07-15
 2004,Milton Vieira,REPUBLICANOS,SAO PAULO,SP,presenca,1,348.01,2026-07-11,2026-07-11
 2004,Milton Vieira,REPUBLICANOS,UBERLANDIA,MG,presenca,1,230.15,2026-06-04,2026-06-04
 2388,Missionário José Olimpio,PL,ALAMBARI,SP,presenca,2,355.4,2026-09-15,2026-09-28
 2388,Missionário José Olimpio,PL,APARECIDA,SP,presenca,1,257.44,2026-07-04,2026-07-04
-2388,Missionário José Olimpio,PL,ARACARIGUAMA,SP,presenca,3,540.72,2025-08-14,2026-05-01
-2388,Missionário José Olimpio,PL,ARACOIABA DA SERRA,SP,presenca,4,423.0,2025-04-17,2026-06-22
+2388,Missionário José Olimpio,PL,ARACARIGUAMA,SP,presenca,4,647.13,2025-08-14,2026-10-25
+2388,Missionário José Olimpio,PL,ARACOIABA DA SERRA,SP,presenca,6,691.71,2025-04-17,2026-11-06
 2388,Missionário José Olimpio,PL,ARAGUARI,MG,presenca,1,176.44,2026-09-13,2026-09-13
 2388,Missionário José Olimpio,PL,ARAMINA,SP,presenca,1,180.12,2026-09-25,2026-09-25
 2388,Missionário José Olimpio,PL,ARARAS,SP,presenca,1,200.0,2026-09-22,2026-09-22
@@ -1488,7 +1507,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2388,Missionário José Olimpio,PL,BOTUCATU,SP,presenca,1,282.78,2026-09-10,2026-09-10
 2388,Missionário José Olimpio,PL,BRAGANCA PAULISTA,SP,presenca,1,75.26,2026-03-31,2026-03-31
 2388,Missionário José Olimpio,PL,BRASILIA,DF,escritorio,1,497.3,2026-02-06,2026-02-06
-2388,Missionário José Olimpio,PL,BRASILIA,DF,presenca,67,9695.97,2025-04-02,2026-11-02
+2388,Missionário José Olimpio,PL,BRASILIA,DF,presenca,70,10151.36,2025-04-02,2026-11-17
 2388,Missionário José Olimpio,PL,CABRALIA PAULISTA,SP,presenca,1,300.96,2026-07-02,2026-07-02
 2388,Missionário José Olimpio,PL,CABREUVA,SP,presenca,2,300.14,2025-08-15,2026-10-02
 2388,Missionário José Olimpio,PL,CAIEIRAS,SP,presenca,6,574.21,2025-05-24,2026-03-21
@@ -1498,13 +1517,13 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2388,Missionário José Olimpio,PL,GUARULHOS,SP,presenca,1,323.05,2026-01-28,2026-01-28
 2388,Missionário José Olimpio,PL,GUZOLANDIA,SP,presenca,1,232.0,2026-04-20,2026-04-20
 2388,Missionário José Olimpio,PL,INDAIATUBA,SP,presenca,1,74.8,2026-07-06,2026-07-06
-2388,Missionário José Olimpio,PL,ITAPETININGA,SP,escritorio,1,2727.65,2026-05-20,2026-05-20
+2388,Missionário José Olimpio,PL,ITAPETININGA,SP,escritorio,2,5227.65,2026-05-20,2026-11-16
 2388,Missionário José Olimpio,PL,ITAPETININGA,SP,presenca,9,1373.38,2025-07-14,2026-10-09
 2388,Missionário José Olimpio,PL,ITATIBA,SP,presenca,6,581.69,2025-08-08,2026-09-25
-2388,Missionário José Olimpio,PL,ITU,SP,presenca,120,24477.6,2025-03-28,2026-10-24
+2388,Missionário José Olimpio,PL,ITU,SP,presenca,123,24933.8,2025-03-28,2026-11-14
 2388,Missionário José Olimpio,PL,JAGUARIUNA,SP,escritorio,1,26.7,2026-05-19,2026-05-19
 2388,Missionário José Olimpio,PL,JARINU,SP,presenca,1,86.45,2025-08-08,2025-08-08
-2388,Missionário José Olimpio,PL,JUNDIAI,SP,presenca,9,704.39,2025-06-02,2026-10-04
+2388,Missionário José Olimpio,PL,JUNDIAI,SP,presenca,11,1042.44,2025-06-02,2026-11-10
 2388,Missionário José Olimpio,PL,JUQUIA,SP,presenca,1,260.96,2026-08-31,2026-08-31
 2388,Missionário José Olimpio,PL,JUQUITIBA,SP,presenca,1,176.07,2026-09-27,2026-09-27
 2388,Missionário José Olimpio,PL,LEME,SP,presenca,1,76.7,2026-08-05,2026-08-05
@@ -1522,15 +1541,15 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2388,Missionário José Olimpio,PL,SANTA ADELIA,SP,presenca,1,308.4,2026-08-18,2026-08-18
 2388,Missionário José Olimpio,PL,SANTA BARBARA D'OESTE,SP,presenca,1,290.02,2026-08-27,2026-08-27
 2388,Missionário José Olimpio,PL,SANTA RITA DO PASSA QUATRO,SP,presenca,1,200.0,2026-09-14,2026-09-14
-2388,Missionário José Olimpio,PL,SANTANA DE PARNAIBA,SP,presenca,6,783.8,2025-06-08,2026-02-18
+2388,Missionário José Olimpio,PL,SANTANA DE PARNAIBA,SP,presenca,7,1006.8,2025-06-08,2026-11-08
 2388,Missionário José Olimpio,PL,SAO JOSE DO RIO PRETO,SP,presenca,4,740.97,2026-06-04,2026-10-07
 2388,Missionário José Olimpio,PL,SAO MIGUEL ARCANJO,SP,presenca,1,64.3,2025-06-21,2025-06-21
 2388,Missionário José Olimpio,PL,SAO PAULO,SP,escritorio,1,216.46,2026-05-22,2026-05-22
-2388,Missionário José Olimpio,PL,SAO PAULO,SP,presenca,98,16893.9,2025-04-05,2026-10-28
-2388,Missionário José Olimpio,PL,SAO ROQUE,SP,presenca,5,683.09,2025-07-18,2026-08-09
+2388,Missionário José Olimpio,PL,SAO PAULO,SP,presenca,100,17318.49,2025-04-05,2026-11-08
+2388,Missionário José Olimpio,PL,SAO ROQUE,SP,presenca,6,791.89,2025-07-18,2026-11-15
 2388,Missionário José Olimpio,PL,SARAPUI,SP,presenca,1,123.0,2025-06-09,2025-06-09
 2388,Missionário José Olimpio,PL,SOROCABA,SP,presenca,28,5494.31,2025-05-14,2026-10-25
-2388,Missionário José Olimpio,PL,TAPIRAI,SP,presenca,3,289.0,2025-05-14,2026-07-31
+2388,Missionário José Olimpio,PL,TAPIRAI,SP,presenca,4,354.0,2025-05-14,2026-10-26
 2388,Missionário José Olimpio,PL,TAQUARITUBA,SP,presenca,1,96.59,2025-06-25,2025-06-25
 2388,Missionário José Olimpio,PL,VARGEM,SP,presenca,1,133.0,2026-07-10,2026-07-10
 2388,Missionário José Olimpio,PL,VILA BOA,GO,presenca,1,275.66,2025-10-02,2025-10-02
@@ -1550,13 +1569,13 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3072,Nilto Tatto,PT,BENTO DE ABREU,SP,presenca,1,220.02,2025-09-12,2025-09-12
 3072,Nilto Tatto,PT,BOITUVA,SP,presenca,3,825.85,2025-09-13,2026-08-29
 3072,Nilto Tatto,PT,BRASILIA,DF,escritorio,3,2293.4,2025-05-19,2026-09-16
-3072,Nilto Tatto,PT,BRASILIA,DF,presenca,97,19682.65,2025-01-07,2026-11-01
+3072,Nilto Tatto,PT,BRASILIA,DF,presenca,102,20803.34,2025-01-07,2026-11-30
 3072,Nilto Tatto,PT,CACAPAVA,SP,presenca,3,751.29,2026-08-06,2026-09-10
 3072,Nilto Tatto,PT,CAJATI,SP,presenca,2,572.0,2026-07-01,2026-07-01
 3072,Nilto Tatto,PT,CAMPINAS,SP,presenca,2,539.86,2026-04-26,2026-07-26
 3072,Nilto Tatto,PT,CAMPOS NOVOS PAULISTA,SP,presenca,1,279.89,2026-09-03,2026-09-03
 3072,Nilto Tatto,PT,CAPAO BONITO,SP,presenca,1,235.39,2026-06-05,2026-06-05
-3072,Nilto Tatto,PT,CERQUEIRA CESAR,SP,presenca,1,324.05,2026-07-25,2026-07-25
+3072,Nilto Tatto,PT,CERQUEIRA CESAR,SP,presenca,2,574.05,2026-07-25,2026-09-16
 3072,Nilto Tatto,PT,CESARIO LANGE,SP,presenca,2,636.65,2025-03-31,2026-09-15
 3072,Nilto Tatto,PT,CORDEIROPOLIS,SP,presenca,2,422.38,2025-03-14,2025-06-02
 3072,Nilto Tatto,PT,DIRCE REIS,SP,presenca,1,318.85,2026-04-25,2026-04-25
@@ -1611,12 +1630,13 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3072,Nilto Tatto,PT,SALVADOR,BA,presenca,2,1951.2,2026-02-02,2026-02-07
 3072,Nilto Tatto,PT,SANTA BARBARA D'OESTE,SP,presenca,2,488.77,2025-03-15,2026-09-23
 3072,Nilto Tatto,PT,SANTA CRUZ DO RIO PARDO,SP,presenca,2,475.02,2025-04-02,2026-06-20
+3072,Nilto Tatto,PT,SANTA ISABEL,SP,presenca,1,249.43,2026-11-02,2026-11-02
 3072,Nilto Tatto,PT,SANTOPOLIS DO AGUAPEI,SP,presenca,1,267.81,2025-06-28,2025-06-28
 3072,Nilto Tatto,PT,SAO BERNARDO DO CAMPO,SP,presenca,1,311.94,2025-03-01,2025-03-01
 3072,Nilto Tatto,PT,SAO CARLOS,SP,presenca,2,571.34,2026-07-18,2026-07-24
 3072,Nilto Tatto,PT,SAO JOSE DO RIO PRETO,SP,presenca,3,1395.11,2025-06-27,2026-05-02
-3072,Nilto Tatto,PT,SAO PAULO,SP,escritorio,81,149473.7,2025-01-02,2026-10-21
-3072,Nilto Tatto,PT,SAO PAULO,SP,presenca,94,25203.13,2025-01-05,2026-10-22
+3072,Nilto Tatto,PT,SAO PAULO,SP,escritorio,82,153093.7,2025-01-02,2026-11-02
+3072,Nilto Tatto,PT,SAO PAULO,SP,presenca,98,26374.07,2025-01-05,2026-11-09
 3072,Nilto Tatto,PT,SAO ROQUE,SP,presenca,2,621.96,2026-06-20,2026-08-08
 3072,Nilto Tatto,PT,SAO SEBASTIAO,SP,presenca,1,275.61,2026-09-09,2026-09-09
 3072,Nilto Tatto,PT,TAQUARITINGA,SP,presenca,1,261.0,2026-07-22,2026-07-22
@@ -1628,21 +1648,21 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2957,Orlando Silva,PCdoB,ANDRADINA,SP,presenca,1,198.0,2026-03-25,2026-03-25
 2957,Orlando Silva,PCdoB,BATATAIS,SP,presenca,1,689.0,2026-03-07,2026-03-07
 2957,Orlando Silva,PCdoB,BELO HORIZONTE,MG,presenca,1,502.17,2025-11-05,2025-11-05
-2957,Orlando Silva,PCdoB,BRASILIA,DF,escritorio,4,5319.48,2025-02-20,2026-10-20
+2957,Orlando Silva,PCdoB,BRASILIA,DF,escritorio,5,5585.58,2025-02-20,2026-11-09
 2957,Orlando Silva,PCdoB,PRESIDENTE PRUDENTE,SP,presenca,1,867.0,2025-10-13,2025-10-13
 2957,Orlando Silva,PCdoB,RIBEIRAO PRETO,SP,presenca,2,2090.11,2025-07-25,2025-08-29
 2957,Orlando Silva,PCdoB,SALVADOR,BA,presenca,1,1329.3,2025-11-06,2025-11-06
 2957,Orlando Silva,PCdoB,SAO LUIS,MA,presenca,1,1134.0,2025-11-05,2025-11-05
-2957,Orlando Silva,PCdoB,SAO PAULO,SP,escritorio,36,46641.22,2025-01-27,2026-07-13
-2957,Orlando Silva,PCdoB,SAO PAULO,SP,presenca,20,76611.83,2025-02-04,2026-09-30
+2957,Orlando Silva,PCdoB,SAO PAULO,SP,escritorio,38,50305.15,2025-01-27,2026-11-04
+2957,Orlando Silva,PCdoB,SAO PAULO,SP,presenca,21,80771.04,2025-02-04,2026-10-31
 1903,Paulinho da Força,SOLIDARIEDADE,BRASILIA,DF,escritorio,3,454.3,2025-04-01,2026-04-28
-1903,Paulinho da Força,SOLIDARIEDADE,BRASILIA,DF,presenca,40,6274.83,2025-02-01,2026-11-03
+1903,Paulinho da Força,SOLIDARIEDADE,BRASILIA,DF,presenca,47,7108.83,2025-02-01,2026-12-01
 1903,Paulinho da Força,SOLIDARIEDADE,SAO PAULO,SP,presenca,31,22318.9,2025-01-06,2026-03-17
 3595,Paulo Alexandre Barbosa,PSD,BRASILIA,DF,escritorio,5,2313.9,2025-06-02,2026-06-17
-3595,Paulo Alexandre Barbosa,PSD,BRASILIA,DF,presenca,2,458.99,2026-06-11,2026-06-30
+3595,Paulo Alexandre Barbosa,PSD,BRASILIA,DF,presenca,4,919.23,2026-06-11,2026-11-07
 3595,Paulo Alexandre Barbosa,PSD,CAMPINAS,SP,escritorio,19,12617.93,2025-02-11,2026-10-09
 3595,Paulo Alexandre Barbosa,PSD,SANTOS,SP,escritorio,38,48064.28,2025-02-11,2026-09-10
-3595,Paulo Alexandre Barbosa,PSD,SAO PAULO,SP,escritorio,35,15876.41,2025-01-09,2026-09-25
+3595,Paulo Alexandre Barbosa,PSD,SAO PAULO,SP,escritorio,36,16481.41,2025-01-09,2026-10-26
 2301,Paulo Freire Costa,PL,BRASILIA,DF,escritorio,2,588.1,2026-03-02,2026-03-02
 2301,Paulo Freire Costa,PL,BRASILIA,DF,presenca,31,5662.82,2025-01-28,2026-10-27
 2301,Paulo Freire Costa,PL,CAMPINAS,SP,escritorio,23,144000.0,2025-01-24,2026-10-23
@@ -1684,17 +1704,17 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1910,Paulo Teixeira,PT,RIO DE JANEIRO,RJ,presenca,1,97.9,2026-04-15,2026-04-15
 1910,Paulo Teixeira,PT,SAO JOAO DA BOA VISTA,SP,presenca,1,253.53,2026-05-15,2026-05-15
 1910,Paulo Teixeira,PT,SAO JOSE DO RIO PRETO,SP,presenca,1,72.8,2026-06-12,2026-06-12
-1910,Paulo Teixeira,PT,SAO PAULO,SP,escritorio,9,16334.94,2026-07-17,2026-09-28
-1910,Paulo Teixeira,PT,SAO PAULO,SP,presenca,56,12208.89,2026-04-11,2026-10-21
+1910,Paulo Teixeira,PT,SAO PAULO,SP,escritorio,11,22626.25,2026-07-17,2026-10-26
+1910,Paulo Teixeira,PT,SAO PAULO,SP,presenca,68,14531.99,2026-04-11,2026-11-22
 1910,Paulo Teixeira,PT,TEJUPA,SP,presenca,1,304.0,2026-06-18,2026-06-18
-2248,Pr. Marco Feliciano,PL,BRASILIA,DF,escritorio,22,19763.4,2025-02-10,2026-09-02
+2248,Pr. Marco Feliciano,PL,BRASILIA,DF,escritorio,24,21283.4,2025-02-10,2026-11-03
 2248,Pr. Marco Feliciano,PL,ORLANDIA,SP,presenca,10,23523.54,2025-03-06,2026-05-12
 3715,Professora Luciene Cavalcante,PSOL,APIAI,SP,presenca,1,289.0,2025-09-13,2025-09-13
 3715,Professora Luciene Cavalcante,PSOL,AVARE,SP,presenca,2,561.0,2025-05-17,2025-05-17
 3715,Professora Luciene Cavalcante,PSOL,BARRETOS,SP,presenca,2,486.0,2026-05-23,2026-05-23
 3715,Professora Luciene Cavalcante,PSOL,BARUERI,SP,presenca,1,242.92,2026-05-04,2026-05-04
 3715,Professora Luciene Cavalcante,PSOL,BRASILIA,DF,escritorio,1,216.0,2025-10-02,2025-10-02
-3715,Professora Luciene Cavalcante,PSOL,BRASILIA,DF,presenca,15,3578.17,2025-02-06,2026-08-07
+3715,Professora Luciene Cavalcante,PSOL,BRASILIA,DF,presenca,17,3687.08,2025-02-06,2026-11-27
 3715,Professora Luciene Cavalcante,PSOL,CABREUVA,SP,presenca,1,170.43,2026-08-14,2026-08-14
 3715,Professora Luciene Cavalcante,PSOL,FORTALEZA,CE,presenca,1,1815.25,2025-09-30,2025-09-30
 3715,Professora Luciene Cavalcante,PSOL,IGUAPE,SP,presenca,1,191.13,2026-08-31,2026-08-31
@@ -1706,13 +1726,13 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3715,Professora Luciene Cavalcante,PSOL,SANTA CRUZ DO RIO PARDO,SP,presenca,2,264.32,2026-05-04,2026-05-06
 3715,Professora Luciene Cavalcante,PSOL,SAO JOSE DO RIO PRETO,SP,presenca,3,1065.24,2026-04-25,2026-05-14
 3715,Professora Luciene Cavalcante,PSOL,SAO PAULO,SP,escritorio,20,105770.45,2025-01-02,2026-09-01
-3715,Professora Luciene Cavalcante,PSOL,SAO PAULO,SP,presenca,45,8247.7,2025-05-27,2026-10-26
+3715,Professora Luciene Cavalcante,PSOL,SAO PAULO,SP,presenca,57,10834.65,2025-05-27,2026-11-27
 3715,Professora Luciene Cavalcante,PSOL,SERRA NEGRA,SP,presenca,1,484.38,2025-09-27,2025-09-27
 3715,Professora Luciene Cavalcante,PSOL,SOROCABA,SP,presenca,2,859.96,2026-06-13,2026-06-13
-3081,Renata Abreu,PODE,BRASILIA,DF,escritorio,13,15221.7,2025-02-27,2026-03-24
-3081,Renata Abreu,PODE,BRASILIA,DF,presenca,61,14001.11,2025-01-31,2026-10-20
-3081,Renata Abreu,PODE,SAO PAULO,SP,escritorio,15,104712.0,2025-01-30,2026-06-01
-3081,Renata Abreu,PODE,SAO PAULO,SP,presenca,65,44457.19,2025-01-02,2026-06-02
+3081,Renata Abreu,PODE,BRASILIA,DF,escritorio,14,15910.9,2025-02-27,2026-10-29
+3081,Renata Abreu,PODE,BRASILIA,DF,presenca,65,15153.2,2025-01-31,2026-11-16
+3081,Renata Abreu,PODE,SAO PAULO,SP,escritorio,16,117912.0,2025-01-30,2026-11-17
+3081,Renata Abreu,PODE,SAO PAULO,SP,presenca,69,45757.19,2025-01-02,2026-11-16
 3784,Ribamar Silva,PODE,ALAMBARI,SP,presenca,1,442.3,2026-01-24,2026-01-24
 3784,Ribamar Silva,PODE,ARACARIGUAMA,SP,presenca,1,283.02,2026-09-07,2026-09-07
 3784,Ribamar Silva,PODE,ARACATUBA,SP,presenca,1,311.7,2026-04-24,2026-04-24
@@ -1724,7 +1744,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3784,Ribamar Silva,PODE,BARUERI,SP,presenca,4,808.7,2025-01-15,2025-08-01
 3784,Ribamar Silva,PODE,BAURU,SP,presenca,1,359.73,2025-05-30,2025-05-30
 3784,Ribamar Silva,PODE,BOITUVA,SP,presenca,3,834.54,2025-11-02,2026-01-10
-3784,Ribamar Silva,PODE,BRASILIA,DF,escritorio,21,17566.7,2025-02-07,2026-09-11
+3784,Ribamar Silva,PODE,BRASILIA,DF,escritorio,22,18266.7,2025-02-07,2026-10-15
 3784,Ribamar Silva,PODE,BRASILIA,DF,presenca,158,26162.35,2025-01-07,2026-10-27
 3784,Ribamar Silva,PODE,CAIEIRAS,SP,presenca,1,250.0,2026-05-21,2026-05-21
 3784,Ribamar Silva,PODE,CAJAMAR,SP,presenca,1,190.0,2025-05-01,2025-05-01
@@ -1746,7 +1766,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3784,Ribamar Silva,PODE,LORENA,SP,presenca,3,814.91,2026-05-15,2026-05-15
 3784,Ribamar Silva,PODE,MACATUBA,SP,presenca,1,285.05,2026-02-27,2026-02-27
 3784,Ribamar Silva,PODE,ORLANDIA,SP,presenca,1,322.46,2026-07-08,2026-07-08
-3784,Ribamar Silva,PODE,OSASCO,SP,presenca,198,52756.26,2025-01-27,2026-10-26
+3784,Ribamar Silva,PODE,OSASCO,SP,presenca,200,53137.46,2025-01-27,2026-10-26
 3784,Ribamar Silva,PODE,PARDINHO,SP,presenca,2,431.62,2025-05-29,2025-09-14
 3784,Ribamar Silva,PODE,PAULISTANIA,SP,presenca,1,262.66,2025-05-29,2025-05-29
 3784,Ribamar Silva,PODE,POPULINA,SP,presenca,1,100.09,2026-07-02,2026-07-02
@@ -1755,7 +1775,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3784,Ribamar Silva,PODE,SANTA CRUZ DO RIO PARDO,SP,presenca,1,515.26,2026-03-06,2026-03-06
 3784,Ribamar Silva,PODE,SANTOS,SP,presenca,1,218.0,2025-02-27,2025-02-27
 3784,Ribamar Silva,PODE,SAO JOSE DO RIO PRETO,SP,presenca,6,2540.48,2025-09-26,2026-07-02
-3784,Ribamar Silva,PODE,SAO PAULO,SP,escritorio,64,167387.16,2025-01-22,2026-10-04
+3784,Ribamar Silva,PODE,SAO PAULO,SP,escritorio,65,174998.46,2025-01-22,2026-10-23
 3784,Ribamar Silva,PODE,SAO PAULO,SP,presenca,13,2252.6,2025-04-13,2026-07-21
 3784,Ribamar Silva,PODE,SAO ROQUE,SP,presenca,1,300.0,2026-05-21,2026-05-21
 3784,Ribamar Silva,PODE,TABOAO DA SERRA,SP,presenca,1,107.5,2025-06-26,2025-06-26
@@ -1786,8 +1806,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3572,Ricardo Salles,NOVO,CRISTALINA,GO,presenca,2,259.24,2026-10-17,2026-10-19
 3572,Ricardo Salles,NOVO,GALIA,SP,presenca,1,229.3,2026-09-05,2026-09-05
 3572,Ricardo Salles,NOVO,GUARANTA,SP,presenca,1,297.01,2026-05-30,2026-05-30
-3572,Ricardo Salles,NOVO,GUARAREMA,SP,presenca,7,1079.88,2026-05-25,2026-09-21
-3572,Ricardo Salles,NOVO,GUARATINGUETA,SP,presenca,5,1392.93,2026-01-31,2026-07-14
+3572,Ricardo Salles,NOVO,GUARAREMA,SP,presenca,8,1275.9,2026-05-25,2026-11-24
+3572,Ricardo Salles,NOVO,GUARATINGUETA,SP,presenca,7,1982.59,2026-01-31,2026-11-18
 3572,Ricardo Salles,NOVO,IBITINGA,SP,presenca,3,1028.18,2026-04-13,2026-04-13
 3572,Ricardo Salles,NOVO,ITAGUAI,RJ,presenca,1,349.95,2026-08-09,2026-08-09
 3572,Ricardo Salles,NOVO,ITANHAEM,SP,presenca,2,388.15,2025-07-09,2025-07-24
@@ -1811,8 +1831,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3572,Ricardo Salles,NOVO,SANTA CRUZ DA CONCEICAO,SP,presenca,1,239.76,2025-04-28,2025-04-28
 3572,Ricardo Salles,NOVO,SAO CARLOS,SP,presenca,1,243.35,2025-05-23,2025-05-23
 3572,Ricardo Salles,NOVO,SAO JOSE DO RIO PRETO,SP,presenca,2,717.26,2026-09-30,2026-10-01
-3572,Ricardo Salles,NOVO,SAO PAULO,SP,escritorio,57,80567.88,2025-03-27,2026-10-15
-3572,Ricardo Salles,NOVO,SAO PAULO,SP,presenca,230,76170.0,2025-02-03,2026-10-29
+3572,Ricardo Salles,NOVO,SAO PAULO,SP,escritorio,60,84871.21,2025-03-27,2026-11-13
+3572,Ricardo Salles,NOVO,SAO PAULO,SP,presenca,240,79696.99,2025-02-03,2026-11-26
 3572,Ricardo Salles,NOVO,SAO SIMAO,SP,presenca,1,155.02,2026-10-18,2026-10-18
 3572,Ricardo Salles,NOVO,SAO VICENTE,SP,presenca,1,433.24,2026-07-22,2026-07-22
 3572,Ricardo Salles,NOVO,SERRANA,SP,presenca,1,390.17,2026-07-17,2026-07-17
@@ -1830,8 +1850,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3660,Rodrigo Gambale,PODE,BERNARDINO DE CAMPOS,SP,presenca,1,253.08,2026-08-21,2026-08-21
 3660,Rodrigo Gambale,PODE,BOITUVA,SP,presenca,6,1740.81,2025-06-14,2026-09-05
 3660,Rodrigo Gambale,PODE,BOTUCATU,SP,presenca,1,230.0,2025-08-30,2025-08-30
-3660,Rodrigo Gambale,PODE,BRASILIA,DF,escritorio,20,9120.0,2025-03-11,2026-07-15
-3660,Rodrigo Gambale,PODE,BRASILIA,DF,presenca,72,11658.51,2025-02-01,2026-08-11
+3660,Rodrigo Gambale,PODE,BRASILIA,DF,escritorio,21,9589.0,2025-03-11,2026-09-15
+3660,Rodrigo Gambale,PODE,BRASILIA,DF,presenca,73,11753.39,2025-02-01,2026-08-27
 3660,Rodrigo Gambale,PODE,CAJAMAR,SP,presenca,1,250.27,2026-07-30,2026-07-30
 3660,Rodrigo Gambale,PODE,CARAGUATATUBA,SP,presenca,5,1238.94,2025-01-25,2026-06-08
 3660,Rodrigo Gambale,PODE,CERQUEIRA CESAR,SP,presenca,2,420.6,2025-06-16,2026-09-25
@@ -1868,7 +1888,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3660,Rodrigo Gambale,PODE,SAO JOAQUIM DA BARRA,SP,presenca,1,133.74,2025-07-14,2025-07-14
 3660,Rodrigo Gambale,PODE,SAO JOSE DOS CAMPOS,SP,presenca,4,957.19,2025-02-10,2025-11-02
 3660,Rodrigo Gambale,PODE,SAO MANUEL,SP,presenca,1,200.01,2025-07-14,2025-07-14
-3660,Rodrigo Gambale,PODE,SAO PAULO,SP,escritorio,54,207886.86,2025-01-22,2026-09-30
+3660,Rodrigo Gambale,PODE,SAO PAULO,SP,escritorio,56,227026.86,2025-01-22,2026-11-27
 3660,Rodrigo Gambale,PODE,SAO PAULO,SP,presenca,28,6582.56,2025-01-27,2026-10-14
 3660,Rodrigo Gambale,PODE,SAO ROQUE,SP,presenca,2,430.91,2025-06-15,2026-09-26
 3660,Rodrigo Gambale,PODE,SAO SEBASTIAO,SP,presenca,2,448.43,2025-01-11,2026-01-05
@@ -1880,9 +1900,9 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3281,Rosana Valle,PL,BELO HORIZONTE,MG,escritorio,16,22384.0,2025-01-03,2026-05-27
 3281,Rosana Valle,PL,BERNARDINO DE CAMPOS,SP,presenca,1,625.0,2025-11-15,2025-11-15
 3281,Rosana Valle,PL,BERTIOGA,SP,presenca,3,621.21,2025-03-23,2025-12-31
-3281,Rosana Valle,PL,BRASILIA,DF,escritorio,4,1526.0,2025-03-11,2026-05-04
-3281,Rosana Valle,PL,BRASILIA,DF,presenca,37,7770.3,2025-02-01,2026-10-07
-3281,Rosana Valle,PL,CAMPINAS,SP,escritorio,39,12672.4,2025-01-24,2026-09-24
+3281,Rosana Valle,PL,BRASILIA,DF,escritorio,5,1715.0,2025-03-11,2026-11-17
+3281,Rosana Valle,PL,BRASILIA,DF,presenca,38,7970.3,2025-02-01,2026-11-10
+3281,Rosana Valle,PL,CAMPINAS,SP,escritorio,41,13273.8,2025-01-24,2026-10-27
 3281,Rosana Valle,PL,CAPIVARI,SP,presenca,1,675.0,2025-05-27,2025-05-27
 3281,Rosana Valle,PL,CUBATAO,SP,presenca,8,1780.7,2025-02-26,2026-08-05
 3281,Rosana Valle,PL,DIADEMA,SP,presenca,1,200.0,2025-05-27,2025-05-27
@@ -1898,19 +1918,19 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3281,Rosana Valle,PL,MONGAGUA,SP,presenca,1,200.0,2025-06-30,2025-06-30
 3281,Rosana Valle,PL,PARAPUA,SP,presenca,1,840.0,2026-07-01,2026-07-01
 3281,Rosana Valle,PL,PARDINHO,SP,presenca,2,348.22,2025-11-14,2025-11-15
-3281,Rosana Valle,PL,PERUIBE,SP,presenca,3,757.23,2025-09-18,2026-06-24
+3281,Rosana Valle,PL,PERUIBE,SP,presenca,4,1085.6,2025-09-18,2026-11-18
 3281,Rosana Valle,PL,PRAIA GRANDE,SP,presenca,2,334.8,2025-11-04,2026-04-04
-3281,Rosana Valle,PL,REGISTRO,SP,presenca,2,1062.18,2026-02-20,2026-02-20
+3281,Rosana Valle,PL,REGISTRO,SP,presenca,3,1162.18,2026-02-20,2026-11-01
 3281,Rosana Valle,PL,RIBEIRAO PRETO,SP,presenca,1,271.74,2025-08-29,2025-08-29
 3281,Rosana Valle,PL,RIO CLARO,SP,presenca,1,142.69,2025-08-30,2025-08-30
-3281,Rosana Valle,PL,SANTOS,SP,escritorio,27,175415.41,2025-01-15,2026-10-15
-3281,Rosana Valle,PL,SANTOS,SP,presenca,421,68257.48,2025-01-02,2026-10-23
+3281,Rosana Valle,PL,SANTOS,SP,escritorio,28,183595.11,2025-01-15,2026-11-12
+3281,Rosana Valle,PL,SANTOS,SP,presenca,436,70718.22,2025-01-02,2026-11-26
 3281,Rosana Valle,PL,SAO BERNARDO DO CAMPO,SP,presenca,7,1116.91,2025-02-22,2026-02-27
 3281,Rosana Valle,PL,SAO CARLOS,SP,presenca,3,1225.01,2025-08-29,2025-08-30
-3281,Rosana Valle,PL,SAO PAULO,SP,escritorio,45,17580.46,2025-01-06,2026-10-11
+3281,Rosana Valle,PL,SAO PAULO,SP,escritorio,46,18211.38,2025-01-06,2026-11-11
 3281,Rosana Valle,PL,SAO PAULO,SP,presenca,19,7763.33,2025-04-25,2026-10-19
 3281,Rosana Valle,PL,SAO ROQUE,SP,presenca,1,236.23,2025-05-30,2025-05-30
-3281,Rosana Valle,PL,SAO VICENTE,SP,escritorio,22,49210.0,2025-01-31,2026-09-22
+3281,Rosana Valle,PL,SAO VICENTE,SP,escritorio,23,51550.0,2025-01-31,2026-10-20
 3281,Rosana Valle,PL,SAO VICENTE,SP,presenca,13,2595.26,2025-02-15,2026-09-11
 3281,Rosana Valle,PL,SERRA NEGRA,SP,presenca,1,259.92,2026-05-17,2026-05-17
 3281,Rosana Valle,PL,SOROCABA,SP,presenca,2,2476.03,2025-05-30,2026-08-04
@@ -1954,16 +1974,16 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1502,Rui Falcão,PT,SAO BERNARDO DO CAMPO,SP,presenca,2,269.64,2025-02-04,2025-05-03
 1502,Rui Falcão,PT,SAO CAETANO DO SUL,SP,presenca,17,4496.39,2025-01-14,2026-05-26
 1502,Rui Falcão,PT,SAO JOSE DO RIO PRETO,SP,presenca,2,415.28,2025-07-28,2025-11-14
-1502,Rui Falcão,PT,SAO PAULO,SP,escritorio,76,173676.53,2025-01-10,2026-09-24
-1502,Rui Falcão,PT,SAO PAULO,SP,presenca,246,44824.51,2025-01-05,2026-10-15
+1502,Rui Falcão,PT,SAO PAULO,SP,escritorio,80,182229.32,2025-01-10,2026-11-17
+1502,Rui Falcão,PT,SAO PAULO,SP,presenca,248,45387.26,2025-01-05,2026-11-19
 1502,Rui Falcão,PT,TABOAO DA SERRA,SP,presenca,1,83.1,2026-03-05,2026-03-05
 1502,Rui Falcão,PT,TAQUARITINGA,SP,presenca,1,286.0,2026-06-12,2026-06-12
 3748,Saulo Pedroso,PSD,APIAI,SP,presenca,1,478.0,2025-10-31,2025-10-31
-3748,Saulo Pedroso,PSD,ATIBAIA,SP,escritorio,56,128364.89,2025-01-18,2026-10-26
-3748,Saulo Pedroso,PSD,ATIBAIA,SP,presenca,24,82519.67,2025-02-03,2026-10-01
+3748,Saulo Pedroso,PSD,ATIBAIA,SP,escritorio,59,130070.51,2025-01-18,2026-11-09
+3748,Saulo Pedroso,PSD,ATIBAIA,SP,presenca,26,87485.57,2025-02-03,2026-11-03
 3748,Saulo Pedroso,PSD,BAURU,SP,presenca,1,115.0,2025-06-12,2025-06-12
 3748,Saulo Pedroso,PSD,BRASILIA,DF,escritorio,1,560.0,2025-08-27,2025-08-27
-3748,Saulo Pedroso,PSD,BRASILIA,DF,presenca,123,31615.45,2025-01-31,2026-10-26
+3748,Saulo Pedroso,PSD,BRASILIA,DF,presenca,129,33340.32,2025-01-31,2026-12-01
 3748,Saulo Pedroso,PSD,BROTAS,SP,presenca,1,243.4,2025-06-12,2025-06-12
 3748,Saulo Pedroso,PSD,CAMPINAS,SP,escritorio,10,5158.25,2025-02-05,2026-05-04
 3748,Saulo Pedroso,PSD,CAMPINAS,SP,presenca,8,1158.47,2025-02-25,2026-03-12
@@ -1988,7 +2008,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3748,Saulo Pedroso,PSD,SAO BENTO DO SAPUCAI,SP,presenca,6,1403.75,2025-04-11,2025-06-23
 3748,Saulo Pedroso,PSD,SAO BERNARDO DO CAMPO,SP,presenca,1,631.07,2025-04-10,2025-04-10
 3748,Saulo Pedroso,PSD,SAO JOSE DO RIO PRETO,SP,presenca,4,1951.16,2025-06-26,2025-06-27
-3748,Saulo Pedroso,PSD,SAO PAULO,SP,escritorio,11,3616.34,2025-01-07,2026-02-11
+3748,Saulo Pedroso,PSD,SAO PAULO,SP,escritorio,13,4314.96,2025-01-07,2026-10-05
 3748,Saulo Pedroso,PSD,SAO PAULO,SP,presenca,18,1327.42,2025-02-13,2026-04-01
 3748,Saulo Pedroso,PSD,SERRA NEGRA,SP,presenca,1,279.48,2026-06-30,2026-06-30
 3748,Saulo Pedroso,PSD,SOROCABA,SP,presenca,3,1983.45,2026-05-15,2026-07-25
@@ -1998,7 +2018,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3596,Simone Marquetto,PP,ALTO PARAISO DE GOIAS,GO,presenca,1,109.87,2025-12-11,2025-12-11
 3596,Simone Marquetto,PP,ANGATUBA,SP,presenca,1,120.0,2025-12-12,2025-12-12
 3596,Simone Marquetto,PP,APARECIDA,SP,presenca,3,1112.44,2025-02-08,2026-02-21
-3596,Simone Marquetto,PP,ARACARIGUAMA,SP,presenca,4,734.46,2025-02-25,2026-05-25
+3596,Simone Marquetto,PP,ARACARIGUAMA,SP,presenca,5,845.88,2025-02-25,2026-10-13
 3596,Simone Marquetto,PP,ARACOIABA DA SERRA,SP,presenca,17,2712.52,2025-04-30,2026-09-10
 3596,Simone Marquetto,PP,ARAGUARI,MG,presenca,1,191.86,2025-01-19,2025-01-19
 3596,Simone Marquetto,PP,ARARAQUARA,SP,presenca,1,105.44,2025-07-09,2025-07-09
@@ -2009,20 +2029,21 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3596,Simone Marquetto,PP,BELO HORIZONTE,MG,presenca,1,915.24,2026-05-26,2026-05-26
 3596,Simone Marquetto,PP,BOITUVA,SP,presenca,1,250.0,2026-02-08,2026-02-08
 3596,Simone Marquetto,PP,BRASILIA,DF,escritorio,4,2625.8,2025-02-25,2026-10-19
-3596,Simone Marquetto,PP,BRASILIA,DF,presenca,67,9659.09,2025-01-19,2026-09-14
+3596,Simone Marquetto,PP,BRASILIA,DF,presenca,70,10209.64,2025-01-19,2026-11-04
 3596,Simone Marquetto,PP,CACAPAVA,SP,presenca,1,79.65,2025-01-24,2025-01-24
 3596,Simone Marquetto,PP,CAMPINAS,SP,presenca,10,1276.71,2025-01-31,2026-09-26
 3596,Simone Marquetto,PP,CAPAO BONITO,SP,presenca,5,989.83,2025-05-02,2026-09-24
+3596,Simone Marquetto,PP,CAPIVARI,SP,presenca,1,222.85,2026-10-19,2026-10-19
 3596,Simone Marquetto,PP,CERQUILHO,SP,presenca,1,262.83,2026-08-22,2026-08-22
 3596,Simone Marquetto,PP,CRUZEIRO,SP,presenca,1,709.96,2025-01-26,2025-01-26
 3596,Simone Marquetto,PP,GUARAREMA,SP,presenca,1,163.25,2025-04-15,2025-04-15
 3596,Simone Marquetto,PP,GUARATINGUETA,SP,presenca,2,447.62,2025-07-13,2026-02-21
-3596,Simone Marquetto,PP,GUARULHOS,SP,presenca,5,1319.21,2025-02-06,2026-04-15
+3596,Simone Marquetto,PP,GUARULHOS,SP,presenca,6,1544.46,2025-02-06,2026-10-21
 3596,Simone Marquetto,PP,INDAIATUBA,SP,presenca,9,1253.81,2025-06-14,2026-09-14
 3596,Simone Marquetto,PP,ITAPETININGA,SP,escritorio,45,58739.33,2025-01-20,2026-09-07
-3596,Simone Marquetto,PP,ITAPETININGA,SP,presenca,170,29063.67,2025-01-02,2026-09-26
+3596,Simone Marquetto,PP,ITAPETININGA,SP,presenca,178,30784.36,2025-01-02,2026-11-02
 3596,Simone Marquetto,PP,ITAPEVA,SP,presenca,2,245.19,2025-01-01,2025-06-14
-3596,Simone Marquetto,PP,ITU,SP,presenca,28,3372.03,2025-01-04,2026-07-25
+3596,Simone Marquetto,PP,ITU,SP,presenca,29,3621.11,2025-01-04,2026-10-03
 3596,Simone Marquetto,PP,ITUPEVA,SP,presenca,1,150.0,2026-02-05,2026-02-05
 3596,Simone Marquetto,PP,JAGUARIUNA,SP,escritorio,15,9292.86,2025-01-08,2026-08-20
 3596,Simone Marquetto,PP,JUAZEIRO DO NORTE,CE,presenca,2,1156.68,2026-09-16,2026-09-16
@@ -2048,8 +2069,8 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3596,Simone Marquetto,PP,SAO JOSE DOS CAMPOS,SP,presenca,1,128.41,2025-05-28,2025-05-28
 3596,Simone Marquetto,PP,SAO MIGUEL ARCANJO,SP,presenca,10,1791.05,2025-01-09,2026-09-20
 3596,Simone Marquetto,PP,SAO PAULO,SP,escritorio,12,1716.34,2025-01-07,2026-08-17
-3596,Simone Marquetto,PP,SAO PAULO,SP,presenca,37,11196.76,2025-01-15,2026-08-31
-3596,Simone Marquetto,PP,SAO ROQUE,SP,presenca,5,522.11,2025-06-18,2025-11-20
+3596,Simone Marquetto,PP,SAO PAULO,SP,presenca,39,11348.36,2025-01-15,2026-10-13
+3596,Simone Marquetto,PP,SAO ROQUE,SP,presenca,7,954.57,2025-06-18,2026-10-11
 3596,Simone Marquetto,PP,SAO VICENTE,SP,presenca,2,231.0,2025-03-24,2026-01-13
 3596,Simone Marquetto,PP,SARAPUI,SP,presenca,1,100.0,2026-08-16,2026-08-16
 3596,Simone Marquetto,PP,SOROCABA,SP,presenca,17,2927.47,2025-01-16,2026-07-02
@@ -2058,14 +2079,14 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3596,Simone Marquetto,PP,TAUBATE,SP,presenca,1,55.06,2025-01-26,2025-01-26
 3596,Simone Marquetto,PP,UBERABA,MG,presenca,1,182.74,2025-01-17,2025-01-17
 3596,Simone Marquetto,PP,VALINHOS,SP,presenca,1,119.98,2025-07-25,2025-07-25
-3596,Simone Marquetto,PP,VOTORANTIM,SP,presenca,2,73.3,2026-01-21,2026-08-21
-3382,Sâmia Bomfim,PSOL,BRASILIA,DF,escritorio,23,18627.8,2025-01-18,2026-09-24
-3382,Sâmia Bomfim,PSOL,BRASILIA,DF,presenca,31,9436.08,2025-01-03,2026-10-16
-3382,Sâmia Bomfim,PSOL,SAO PAULO,SP,escritorio,62,116377.05,2025-01-02,2026-08-07
+3596,Simone Marquetto,PP,VOTORANTIM,SP,presenca,3,120.1,2026-01-21,2026-10-10
+3382,Sâmia Bomfim,PSOL,BRASILIA,DF,escritorio,25,20327.8,2025-01-18,2026-11-23
+3382,Sâmia Bomfim,PSOL,BRASILIA,DF,presenca,34,10252.78,2025-01-03,2026-11-16
+3382,Sâmia Bomfim,PSOL,SAO PAULO,SP,escritorio,66,123894.06,2025-01-02,2026-11-09
 3684,Sônia Guajajara,PSOL,ARAGUARI,MG,presenca,1,246.06,2026-08-14,2026-08-14
 3684,Sônia Guajajara,PSOL,ATIBAIA,SP,presenca,1,100.0,2026-06-27,2026-06-27
 3684,Sônia Guajajara,PSOL,BRASILIA,DF,escritorio,1,573.5,2026-05-21,2026-05-21
-3684,Sônia Guajajara,PSOL,BRASILIA,DF,presenca,3,3656.5,2026-05-27,2026-08-13
+3684,Sônia Guajajara,PSOL,BRASILIA,DF,presenca,7,4940.4,2026-05-27,2026-11-04
 3684,Sônia Guajajara,PSOL,CARAGUATATUBA,SP,presenca,1,200.01,2026-09-01,2026-09-01
 3684,Sônia Guajajara,PSOL,ELDORADO,SP,presenca,1,285.73,2026-09-06,2026-09-06
 3684,Sônia Guajajara,PSOL,PORTO SEGURO,BA,presenca,1,485.1,2026-08-01,2026-08-01
@@ -2075,9 +2096,9 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3208,Tabata Amaral,PSB,AMERICANA,SP,escritorio,1,320.0,2026-05-26,2026-05-26
 3208,Tabata Amaral,PSB,BOA ESPERANCA DO SUL,SP,presenca,1,210.0,2026-07-22,2026-07-22
 3208,Tabata Amaral,PSB,BRASILIA,DF,escritorio,3,1072.55,2025-03-11,2025-12-11
-3208,Tabata Amaral,PSB,BRASILIA,DF,presenca,79,22019.77,2025-01-16,2026-11-03
+3208,Tabata Amaral,PSB,BRASILIA,DF,presenca,82,22919.77,2025-01-16,2026-11-15
 3208,Tabata Amaral,PSB,CAMPINAS,SP,escritorio,2,291.06,2026-05-08,2026-05-08
-3208,Tabata Amaral,PSB,COTIA,SP,presenca,56,15720.96,2025-07-23,2026-10-21
+3208,Tabata Amaral,PSB,COTIA,SP,presenca,59,16435.49,2025-07-23,2026-11-20
 3208,Tabata Amaral,PSB,DIADEMA,SP,presenca,1,254.8,2026-05-23,2026-05-23
 3208,Tabata Amaral,PSB,JAU,SP,presenca,1,187.65,2026-07-04,2026-07-04
 3208,Tabata Amaral,PSB,OSASCO,SP,presenca,4,955.12,2025-06-07,2026-05-27
@@ -2085,12 +2106,12 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 3208,Tabata Amaral,PSB,RIBEIRAO PRETO,SP,presenca,3,680.88,2025-11-08,2026-07-25
 3208,Tabata Amaral,PSB,ROSEIRA,SP,presenca,1,265.54,2025-11-23,2025-11-23
 3208,Tabata Amaral,PSB,SANTANA DE PARNAIBA,SP,escritorio,4,720.0,2025-03-28,2026-05-27
-3208,Tabata Amaral,PSB,SAO PAULO,SP,escritorio,74,281732.72,2025-01-15,2026-10-09
-3208,Tabata Amaral,PSB,SAO PAULO,SP,presenca,192,52770.86,2025-01-13,2026-10-28
+3208,Tabata Amaral,PSB,SAO PAULO,SP,escritorio,79,297387.84,2025-01-15,2026-11-09
+3208,Tabata Amaral,PSB,SAO PAULO,SP,presenca,199,54859.96,2025-01-13,2026-11-19
 3208,Tabata Amaral,PSB,TAUBATE,SP,presenca,2,606.49,2025-07-31,2025-08-02
 3208,Tabata Amaral,PSB,UBATUBA,SP,presenca,1,224.42,2025-12-05,2025-12-05
 2395,Tiririca,PSD,BRASILIA,DF,escritorio,3,423.6,2025-04-03,2026-03-26
-2395,Tiririca,PSD,BRASILIA,DF,presenca,32,9154.74,2025-01-09,2026-05-27
+2395,Tiririca,PSD,BRASILIA,DF,presenca,35,9998.84,2025-01-09,2026-11-30
 2395,Tiririca,PSD,SAO JOSE DO RIO PRETO,SP,presenca,2,720.0,2025-01-13,2025-01-13
 2395,Tiririca,PSD,SAO PAULO,SP,presenca,14,7484.75,2025-02-16,2026-07-22
 1699,Vicentinho,PT,BRASILIA,DF,escritorio,15,12488.57,2025-01-16,2026-03-25
@@ -2145,7 +2166,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 1951,Vinicius Carvalho,PL,LENCOIS PAULISTA,SP,presenca,1,375.81,2025-06-06,2025-06-06
 1951,Vinicius Carvalho,PL,MARILIA,SP,presenca,19,7200.0,2025-08-05,2026-05-02
 1951,Vinicius Carvalho,PL,OLIMPIA,SP,presenca,1,234.0,2026-07-23,2026-07-23
-1951,Vinicius Carvalho,PL,OSASCO,SP,escritorio,65,163957.72,2025-01-21,2026-09-22
+1951,Vinicius Carvalho,PL,OSASCO,SP,escritorio,69,173085.0,2025-01-21,2026-10-05
 1951,Vinicius Carvalho,PL,OSASCO,SP,presenca,15,13704.34,2025-04-14,2026-10-25
 1951,Vinicius Carvalho,PL,OURINHOS,SP,presenca,2,1083.02,2026-03-20,2026-04-21
 1951,Vinicius Carvalho,PL,PARDINHO,SP,presenca,11,3890.6,2026-02-20,2026-08-21
@@ -2174,9 +2195,9 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2954,Vitor Lippi,PSD,ARACOIABA DA SERRA,SP,presenca,5,703.05,2025-03-21,2025-10-25
 2954,Vitor Lippi,PSD,BARUERI,SP,presenca,1,211.88,2025-12-08,2025-12-08
 2954,Vitor Lippi,PSD,BOITUVA,SP,presenca,2,152.47,2025-10-17,2026-03-31
-2954,Vitor Lippi,PSD,BRASILIA,DF,escritorio,71,37167.0,2025-01-08,2026-10-18
-2954,Vitor Lippi,PSD,BRASILIA,DF,presenca,71,7856.22,2025-01-28,2026-08-26
-2954,Vitor Lippi,PSD,CAMPINAS,SP,escritorio,21,6601.43,2025-02-05,2026-09-22
+2954,Vitor Lippi,PSD,BRASILIA,DF,escritorio,73,38247.0,2025-01-08,2026-11-17
+2954,Vitor Lippi,PSD,BRASILIA,DF,presenca,72,8143.49,2025-01-28,2026-11-11
+2954,Vitor Lippi,PSD,CAMPINAS,SP,escritorio,22,7012.38,2025-02-05,2026-10-22
 2954,Vitor Lippi,PSD,CAMPINAS,SP,presenca,13,528.91,2025-02-17,2026-04-13
 2954,Vitor Lippi,PSD,CAPAO BONITO,SP,presenca,56,7894.85,2025-01-23,2026-10-07
 2954,Vitor Lippi,PSD,CAPELA DO ALTO,SP,presenca,1,351.18,2026-08-14,2026-08-14
@@ -2188,7 +2209,7 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2954,Vitor Lippi,PSD,ITAI,SP,presenca,2,300.0,2025-11-12,2025-11-12
 2954,Vitor Lippi,PSD,ITAPETININGA,SP,presenca,5,504.77,2025-03-20,2025-11-18
 2954,Vitor Lippi,PSD,ITAPEVA,SP,presenca,12,2180.42,2025-01-28,2026-02-06
-2954,Vitor Lippi,PSD,ITARARE,SP,presenca,22,4246.49,2025-01-27,2026-09-21
+2954,Vitor Lippi,PSD,ITARARE,SP,presenca,23,4466.49,2025-01-27,2026-09-21
 2954,Vitor Lippi,PSD,JACAREI,SP,presenca,1,151.86,2025-08-25,2025-08-25
 2954,Vitor Lippi,PSD,PALMITAL,SP,presenca,5,783.08,2025-11-10,2026-03-31
 2954,Vitor Lippi,PSD,PARANAPANEMA,SP,presenca,7,1314.42,2025-06-24,2025-11-13
@@ -2198,11 +2219,11 @@ deputado_id,deputado,partido,municipio,uf,grupo,notas,valor,primeira_data,ultima
 2954,Vitor Lippi,PSD,SALTO DE PIRAPORA,SP,presenca,2,200.0,2026-02-11,2026-04-01
 2954,Vitor Lippi,PSD,SAO JOSE DOS CAMPOS,SP,presenca,1,594.3,2025-08-25,2025-08-25
 2954,Vitor Lippi,PSD,SAO MIGUEL ARCANJO,SP,presenca,1,53.0,2026-01-26,2026-01-26
-2954,Vitor Lippi,PSD,SAO PAULO,SP,escritorio,41,10257.19,2025-01-16,2026-09-27
+2954,Vitor Lippi,PSD,SAO PAULO,SP,escritorio,42,10506.31,2025-01-16,2026-10-19
 2954,Vitor Lippi,PSD,SAO PAULO,SP,presenca,22,2809.43,2025-02-06,2026-08-21
 2954,Vitor Lippi,PSD,SAO ROQUE,SP,presenca,2,91.5,2025-01-17,2026-08-12
-2954,Vitor Lippi,PSD,SOROCABA,SP,escritorio,115,160091.25,2025-01-02,2026-10-13
-2954,Vitor Lippi,PSD,SOROCABA,SP,presenca,284,100410.63,2025-01-02,2026-10-26
+2954,Vitor Lippi,PSD,SOROCABA,SP,escritorio,120,169711.74,2025-01-02,2026-11-12
+2954,Vitor Lippi,PSD,SOROCABA,SP,presenca,292,105294.32,2025-01-02,2026-11-11
 2954,Vitor Lippi,PSD,TAQUARITUBA,SP,presenca,8,1239.0,2025-06-25,2026-07-07
 2954,Vitor Lippi,PSD,TIETE,SP,presenca,2,200.0,2025-09-15,2026-03-26
 2954,Vitor Lippi,PSD,VOTORANTIM,SP,presenca,11,1419.5,2025-10-29,2026-08-19
